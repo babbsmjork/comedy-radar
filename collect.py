@@ -677,7 +677,12 @@ def parse_port_feed(payload, venue, today):
 
 
 def collect_port_feed(url, venue, today):
-    return parse_port_feed(json.loads(get(url)), venue, today)
+    # The publisher explicitly offers this endpoint for apps and automation.
+    # Use its public JSON API, not the HTML crawler or its robots.txt preflight.
+    response = requests.get(url, headers={'User-Agent': UA, 'Accept': 'application/json'},
+                            timeout=(10, 35))
+    response.raise_for_status()
+    return parse_port_feed(response.json(), venue, today)
 
 
 def keep_port_engagement_ids(rows, cached):
