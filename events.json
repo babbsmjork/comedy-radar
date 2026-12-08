@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-08T03:58:30.341817+00:00",
+  "updated_at": "2026-12-08T04:13:45.532971+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-08T03:58:30.341817+00:00",
+      "last_success": "2026-12-08T04:13:45.532971+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-08T03:58:30.341817+00:00",
+      "last_success": "2026-12-08T04:13:45.532971+00:00",
       "count": 74
     },
     "improv": {
-      "last_success": "2026-12-08T03:58:30.341817+00:00",
+      "last_success": "2026-12-08T04:13:45.532971+00:00",
       "count": 57
     },
     "port": {
@@ -21,7 +21,8 @@
       "count": 5
     },
     "hall": {
-      "error": "No individually dated Hall calendar cards parsed"
+      "error": "Partial coverage: 43 dated cards, 37 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
+      "count": 6
     },
     "arena": {
       "error": "Partial coverage: 16 of 17 detail links parsed; full schedule not verified (0 fetch errors)",
@@ -877,6 +878,17 @@
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
     },
     {
+      "venue": "hall",
+      "title": "Gary Owen: No Hard Feelings Tour",
+      "performer": "Gary Owen: No Hard Feelings Tour",
+      "date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "url": "https://www.capitalonehall.com/events/detail/garyowen-no-hard-feelings-tour",
+      "showtimes": [],
+      "id": "hall:/events/detail/garyowen-no-hard-feelings-tour",
+      "first_seen": "2026-12-08T04:13:45.532971+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Adam Freesman",
       "performer": "Adam Freesman",
@@ -1029,6 +1041,17 @@
       "showtimes": [],
       "id": "improv:/events/144617",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "hall",
+      "title": "Ari Matti: Here To Stay Tour",
+      "performer": "Ari Matti: Here To Stay Tour",
+      "date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "url": "https://www.capitalonehall.com/events/detail/ari-matti-here-to-stay-tour",
+      "showtimes": [],
+      "id": "hall:/events/detail/ari-matti-here-to-stay-tour",
+      "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
       "venue": "magoobys",
@@ -1339,6 +1362,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "hall",
+      "title": "Charlie Berens: The Lost and Found Tour",
+      "performer": "Charlie Berens: The Lost and Found Tour",
+      "date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "url": "https://www.capitalonehall.com/events/detail/charlie-berens-the-lost-and-found-tour",
+      "showtimes": [],
+      "id": "hall:/events/detail/charlie-berens-the-lost-and-found-tour",
+      "first_seen": "2026-12-08T04:13:45.532971+00:00"
+    },
+    {
       "venue": "improv",
       "title": "Hear Me Out with Nick Smith",
       "performer": "Hear Me Out with Nick Smith",
@@ -1592,6 +1626,28 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "hall",
+      "title": "Killers of Kill Tony",
+      "performer": "Killers of Kill Tony",
+      "date": "2027-04-23",
+      "end_date": "2027-04-23",
+      "url": "https://www.capitalonehall.com/events/detail/killers-of-kill-tony",
+      "showtimes": [],
+      "id": "hall:/events/detail/killers-of-kill-tony",
+      "first_seen": "2026-12-08T04:13:45.532971+00:00"
+    },
+    {
+      "venue": "hall",
+      "title": "Bored Teachers “Is It Friday Yet?!” Comedy Tour",
+      "performer": "Bored Teachers “Is It Friday Yet?!” Comedy Tour",
+      "date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "url": "https://www.capitalonehall.com/events/detail/bored-teachers-is-it-friday-yet-comedy-tour",
+      "showtimes": [],
+      "id": "hall:/events/detail/bored-teachers-is-it-friday-yet-comedy-tour",
+      "first_seen": "2026-12-08T04:13:45.532971+00:00"
+    },
+    {
       "venue": "improv",
       "title": "Dr. Jason Leong: In Laughing Memory",
       "performer": "Dr. Jason Leong: In Laughing Memory",
@@ -1623,6 +1679,17 @@
       "showtimes": [],
       "id": "loft:/events/145566",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "hall",
+      "title": "Henry Cho: It’s What I Do",
+      "performer": "Henry Cho: It’s What I Do",
+      "date": "2027-04-30",
+      "end_date": "2027-04-30",
+      "url": "https://www.capitalonehall.com/events/detail/henry-cho-its-what-i-do",
+      "showtimes": [],
+      "id": "hall:/events/detail/henry-cho-its-what-i-do",
+      "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
       "venue": "improv",
