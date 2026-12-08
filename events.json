@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-08T03:14:57.613210+00:00",
+  "updated_at": "2026-12-08T03:22:26.751146+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-08T03:14:57.613210+00:00",
+      "last_success": "2026-12-08T03:22:26.751146+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-08T03:14:57.613210+00:00",
+      "last_success": "2026-12-08T03:22:26.751146+00:00",
       "count": 74
+    },
+    "improv": {
+      "last_success": "2026-12-08T03:22:26.751146+00:00",
+      "count": 57
+    },
+    "port": {
+      "error": "403 Client Error: Forbidden for url: https://portcomedy.com/calendar/"
     }
   },
   "events": [
@@ -43,6 +50,28 @@
       "showtimes": [],
       "id": "magoobys:/events/139301",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Festival of Laughs: Eitan Levine",
+      "performer": "Festival of Laughs: Eitan Levine",
+      "date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "url": "https://dcimprov-com.seatengine.com/events/139221",
+      "showtimes": [],
+      "id": "improv:/events/139221",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Emily Catalano",
+      "performer": "Emily Catalano",
+      "date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "url": "https://dcimprov-com.seatengine.com/events/124019",
+      "showtimes": [],
+      "id": "improv:/events/124019",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -100,6 +129,28 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Darren Fleet",
+      "performer": "Darren Fleet",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "url": "https://dcimprov-com.seatengine.com/events/141034",
+      "showtimes": [],
+      "id": "improv:/events/141034",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Read the Room",
+      "performer": "Read the Room",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "url": "https://dcimprov-com.seatengine.com/events/141135",
+      "showtimes": [],
+      "id": "improv:/events/141135",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Sam Morril",
       "performer": "Sam Morril",
@@ -144,6 +195,39 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Josh Adam Meyers",
+      "performer": "Josh Adam Meyers",
+      "date": "2026-12-18",
+      "end_date": "2026-12-19",
+      "url": "https://dcimprov-com.seatengine.com/events/143722",
+      "showtimes": [],
+      "id": "improv:/events/143722",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Sam Jay",
+      "performer": "Sam Jay",
+      "date": "2026-12-18",
+      "end_date": "2026-12-19",
+      "url": "https://dcimprov-com.seatengine.com/events/140593",
+      "showtimes": [],
+      "id": "improv:/events/140593",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Latrice Royale: WHY IT GOTTA BE WHITE CHRISTMAS?!",
+      "performer": "Latrice Royale: WHY IT GOTTA BE WHITE CHRISTMAS?!",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "url": "https://dcimprov-com.seatengine.com/events/145191",
+      "showtimes": [],
+      "id": "improv:/events/145191",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Vlad Caamano",
       "performer": "Vlad Caamano",
@@ -155,6 +239,28 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "The Washington Roast",
+      "performer": "The Washington Roast",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "url": "https://dcimprov-com.seatengine.com/events/145329",
+      "showtimes": [],
+      "id": "improv:/events/145329",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Joe Clair",
+      "performer": "Joe Clair",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "url": "https://dcimprov-com.seatengine.com/events/145644",
+      "showtimes": [],
+      "id": "improv:/events/145644",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "COMEDY CANTONESE Featuring Raanan Hershberg",
       "performer": "COMEDY CANTONESE Featuring Raanan Hershberg",
@@ -164,6 +270,17 @@
       "showtimes": [],
       "id": "magoobys:/events/130219",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Red Grant",
+      "performer": "Red Grant",
+      "date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "url": "https://dcimprov-com.seatengine.com/events/142666",
+      "showtimes": [],
+      "id": "improv:/events/142666",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -210,6 +327,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Ryan Davis",
+      "performer": "Ryan Davis",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "url": "https://dcimprov-com.seatengine.com/events/142421",
+      "showtimes": [],
+      "id": "improv:/events/142421",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Tommy Armstrong",
       "performer": "Tommy Armstrong",
@@ -232,6 +360,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Michael Rowland",
+      "performer": "Michael Rowland",
+      "date": "2027-01-07",
+      "end_date": "2027-01-09",
+      "url": "https://dcimprov-com.seatengine.com/events/143741",
+      "showtimes": [],
+      "id": "improv:/events/143741",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Peyton Ruddy",
       "performer": "Peyton Ruddy",
@@ -241,6 +380,28 @@
       "showtimes": [],
       "id": "loft:/events/135733",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Script to Spotlight",
+      "performer": "Script to Spotlight",
+      "date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "url": "https://dcimprov-com.seatengine.com/events/146089",
+      "showtimes": [],
+      "id": "improv:/events/146089",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Taylor Tomlinson Tries Out New Ideas",
+      "performer": "Taylor Tomlinson Tries Out New Ideas",
+      "date": "2027-01-07",
+      "end_date": "2027-01-10",
+      "url": "https://dcimprov-com.seatengine.com/events/143574",
+      "showtimes": [],
+      "id": "improv:/events/143574",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "loft",
@@ -276,6 +437,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Beginning Improv with Chris Ulrich",
+      "performer": "Beginning Improv with Chris Ulrich",
+      "date": "2027-01-09",
+      "end_date": "2027-01-11",
+      "url": "https://dcimprov-com.seatengine.com/events/147120",
+      "showtimes": [],
+      "id": "improv:/events/147120",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Wil Milz",
       "performer": "Wil Milz",
@@ -285,6 +457,17 @@
       "showtimes": [],
       "id": "loft:/events/144296",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Intro to Sketch (online)",
+      "performer": "Intro to Sketch (online)",
+      "date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "url": "https://dcimprov-com.seatengine.com/events/146090",
+      "showtimes": [],
+      "id": "improv:/events/146090",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "loft",
@@ -320,6 +503,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Roy Wood Jr.",
+      "performer": "Roy Wood Jr.",
+      "date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "url": "https://dcimprov-com.seatengine.com/events/144566",
+      "showtimes": [],
+      "id": "improv:/events/144566",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Julia Shiplett",
       "performer": "Julia Shiplett",
@@ -340,6 +534,28 @@
       "showtimes": [],
       "id": "magoobys:/events/146376",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Yurié Collins",
+      "performer": "Yurié Collins",
+      "date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "url": "https://dcimprov-com.seatengine.com/events/146821",
+      "showtimes": [],
+      "id": "improv:/events/146821",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Patrick Warburton",
+      "performer": "Patrick Warburton",
+      "date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "url": "https://dcimprov-com.seatengine.com/events/145324",
+      "showtimes": [],
+      "id": "improv:/events/145324",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "loft",
@@ -364,6 +580,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Damon Williams",
+      "performer": "Damon Williams",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "url": "https://dcimprov-com.seatengine.com/events/142410",
+      "showtimes": [],
+      "id": "improv:/events/142410",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Erik Griffin",
       "performer": "Erik Griffin",
@@ -373,6 +600,17 @@
       "showtimes": [],
       "id": "loft:/events/137291",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Make Up Party: Television",
+      "performer": "Make Up Party: Television",
+      "date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "url": "https://dcimprov-com.seatengine.com/events/148485",
+      "showtimes": [],
+      "id": "improv:/events/148485",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "loft",
@@ -395,6 +633,17 @@
       "showtimes": [],
       "id": "loft:/events/145600",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Liza Treyger",
+      "performer": "Liza Treyger",
+      "date": "2027-01-22",
+      "end_date": "2027-01-23",
+      "url": "https://dcimprov-com.seatengine.com/events/141657",
+      "showtimes": [],
+      "id": "improv:/events/141657",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -430,6 +679,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Craig Robinson",
+      "performer": "Craig Robinson",
+      "date": "2027-01-28",
+      "end_date": "2027-01-31",
+      "url": "https://dcimprov-com.seatengine.com/events/141665",
+      "showtimes": [],
+      "id": "improv:/events/141665",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Dylan Carlino",
       "performer": "Dylan Carlino",
@@ -463,6 +723,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Read the Room",
+      "performer": "Read the Room",
+      "date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "url": "https://dcimprov-com.seatengine.com/events/148474",
+      "showtimes": [],
+      "id": "improv:/events/148474",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Mark Paul",
       "performer": "Mark Paul",
@@ -472,6 +743,17 @@
       "showtimes": [],
       "id": "magoobys:/events/143207",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Charles McBee",
+      "performer": "Charles McBee",
+      "date": "2027-02-03",
+      "end_date": "2027-02-03",
+      "url": "https://dcimprov-com.seatengine.com/events/146399",
+      "showtimes": [],
+      "id": "improv:/events/146399",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -496,6 +778,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Moshe Kasher",
+      "performer": "Moshe Kasher",
+      "date": "2027-02-04",
+      "end_date": "2027-02-06",
+      "url": "https://dcimprov-com.seatengine.com/events/145120",
+      "showtimes": [],
+      "id": "improv:/events/145120",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Tony Dabas",
       "performer": "Tony Dabas",
@@ -507,6 +800,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Kevin Iso",
+      "performer": "Kevin Iso",
+      "date": "2027-02-05",
+      "end_date": "2027-02-07",
+      "url": "https://dcimprov-com.seatengine.com/events/146004",
+      "showtimes": [],
+      "id": "improv:/events/146004",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Adam Freesman",
       "performer": "Adam Freesman",
@@ -516,6 +820,17 @@
       "showtimes": [],
       "id": "loft:/events/147821",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Malik B",
+      "performer": "Malik B",
+      "date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "url": "https://dcimprov-com.seatengine.com/events/145409",
+      "showtimes": [],
+      "id": "improv:/events/145409",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -540,6 +855,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Chris Redd",
+      "performer": "Chris Redd",
+      "date": "2027-02-11",
+      "end_date": "2027-02-13",
+      "url": "https://dcimprov-com.seatengine.com/events/145877",
+      "showtimes": [],
+      "id": "improv:/events/145877",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Zainab Johnson",
       "performer": "Zainab Johnson",
@@ -562,6 +888,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Patricia Peña: Malgusto",
+      "performer": "Patricia Peña: Malgusto",
+      "date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "url": "https://dcimprov-com.seatengine.com/events/147185",
+      "showtimes": [],
+      "id": "improv:/events/147185",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Matt Lopes",
       "performer": "Matt Lopes",
@@ -571,6 +908,28 @@
       "showtimes": [],
       "id": "loft:/events/145312",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Nicole Byer",
+      "performer": "Nicole Byer",
+      "date": "2027-02-18",
+      "end_date": "2027-02-21",
+      "url": "https://dcimprov-com.seatengine.com/events/143858",
+      "showtimes": [],
+      "id": "improv:/events/143858",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Punch It Up! The Variety Show Class",
+      "performer": "Punch It Up! The Variety Show Class",
+      "date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "url": "https://dcimprov-com.seatengine.com/events/147331",
+      "showtimes": [],
+      "id": "improv:/events/147331",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "loft",
@@ -593,6 +952,17 @@
       "showtimes": [],
       "id": "magoobys:/events/137122",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Olivia Carter",
+      "performer": "Olivia Carter",
+      "date": "2027-02-19",
+      "end_date": "2027-02-20",
+      "url": "https://dcimprov-com.seatengine.com/events/144617",
+      "showtimes": [],
+      "id": "improv:/events/144617",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -628,6 +998,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Greg Warren",
+      "performer": "Greg Warren",
+      "date": "2027-02-26",
+      "end_date": "2027-02-28",
+      "url": "https://dcimprov-com.seatengine.com/events/142966",
+      "showtimes": [],
+      "id": "improv:/events/142966",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Jared Goldstein",
       "performer": "Jared Goldstein",
@@ -637,6 +1018,17 @@
       "showtimes": [],
       "id": "loft:/events/144828",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Family Comedy Show starring Greg Warren",
+      "performer": "Family Comedy Show starring Greg Warren",
+      "date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "url": "https://dcimprov-com.seatengine.com/events/143606",
+      "showtimes": [],
+      "id": "improv:/events/143606",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -727,6 +1119,28 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Jeffrey Keller",
+      "performer": "Jeffrey Keller",
+      "date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "url": "https://dcimprov-com.seatengine.com/events/147929",
+      "showtimes": [],
+      "id": "improv:/events/147929",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Jake Lambert: The Sunshine Kid",
+      "performer": "Jake Lambert: The Sunshine Kid",
+      "date": "2027-03-10",
+      "end_date": "2027-03-10",
+      "url": "https://dcimprov-com.seatengine.com/events/146902",
+      "showtimes": [],
+      "id": "improv:/events/146902",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Chris D'Elia",
       "performer": "Chris D'Elia",
@@ -749,6 +1163,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Ashley Gavin",
+      "performer": "Ashley Gavin",
+      "date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "url": "https://dcimprov-com.seatengine.com/events/144164",
+      "showtimes": [],
+      "id": "improv:/events/144164",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Hanna Dickinson",
       "performer": "Hanna Dickinson",
@@ -758,6 +1183,17 @@
       "showtimes": [],
       "id": "loft:/events/148602",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Leonard Ouzts",
+      "performer": "Leonard Ouzts",
+      "date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "url": "https://dcimprov-com.seatengine.com/events/146339",
+      "showtimes": [],
+      "id": "improv:/events/146339",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -771,6 +1207,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "St. Patrick's Day with Jarlath Regan",
+      "performer": "St. Patrick's Day with Jarlath Regan",
+      "date": "2027-03-17",
+      "end_date": "2027-03-17",
+      "url": "https://dcimprov-com.seatengine.com/events/147014",
+      "showtimes": [],
+      "id": "improv:/events/147014",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Aaron Branch",
       "performer": "Aaron Branch",
@@ -780,6 +1227,17 @@
       "showtimes": [],
       "id": "loft:/events/144791",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "DL Hughley",
+      "performer": "DL Hughley",
+      "date": "2027-03-18",
+      "end_date": "2027-03-21",
+      "url": "https://dcimprov-com.seatengine.com/events/145401",
+      "showtimes": [],
+      "id": "improv:/events/145401",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -804,6 +1262,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Hear Me Out with Nick Smith",
+      "performer": "Hear Me Out with Nick Smith",
+      "date": "2027-03-24",
+      "end_date": "2027-03-24",
+      "url": "https://dcimprov-com.seatengine.com/events/143733",
+      "showtimes": [],
+      "id": "improv:/events/143733",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Ali Sultan",
       "performer": "Ali Sultan",
@@ -813,6 +1282,17 @@
       "showtimes": [],
       "id": "loft:/events/146201",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Lil Duval",
+      "performer": "Lil Duval",
+      "date": "2027-03-25",
+      "end_date": "2027-03-27",
+      "url": "https://dcimprov-com.seatengine.com/events/144119",
+      "showtimes": [],
+      "id": "improv:/events/144119",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -859,6 +1339,28 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Crystal Marie",
+      "performer": "Crystal Marie",
+      "date": "2027-03-31",
+      "end_date": "2027-03-31",
+      "url": "https://dcimprov-com.seatengine.com/events/144120",
+      "showtimes": [],
+      "id": "improv:/events/144120",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Chris Distefano",
+      "performer": "Chris Distefano",
+      "date": "2027-04-01",
+      "end_date": "2027-04-03",
+      "url": "https://dcimprov-com.seatengine.com/events/145740",
+      "showtimes": [],
+      "id": "improv:/events/145740",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Preacher Lawson",
       "performer": "Preacher Lawson",
@@ -892,6 +1394,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Alyce Chan",
+      "performer": "Alyce Chan",
+      "date": "2027-04-08",
+      "end_date": "2027-04-08",
+      "url": "https://dcimprov-com.seatengine.com/events/148677",
+      "showtimes": [],
+      "id": "improv:/events/148677",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Loni Love",
       "performer": "Loni Love",
@@ -901,6 +1414,17 @@
       "showtimes": [],
       "id": "loft:/events/145485",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "One-Liners That Work (online)",
+      "performer": "One-Liners That Work (online)",
+      "date": "2027-04-08",
+      "end_date": "2027-04-08",
+      "url": "https://dcimprov-com.seatengine.com/events/146094",
+      "showtimes": [],
+      "id": "improv:/events/146094",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -934,6 +1458,17 @@
       "showtimes": [],
       "id": "loft:/events/145910",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Caitlin Peluffo",
+      "performer": "Caitlin Peluffo",
+      "date": "2027-04-15",
+      "end_date": "2027-04-17",
+      "url": "https://dcimprov-com.seatengine.com/events/145390",
+      "showtimes": [],
+      "id": "improv:/events/145390",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -980,6 +1515,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Dr. Jason Leong: In Laughing Memory",
+      "performer": "Dr. Jason Leong: In Laughing Memory",
+      "date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "url": "https://dcimprov-com.seatengine.com/events/146713",
+      "showtimes": [],
+      "id": "improv:/events/146713",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Ahren Belisle",
       "performer": "Ahren Belisle",
@@ -1000,6 +1546,17 @@
       "showtimes": [],
       "id": "loft:/events/145566",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Creating Characters That Stick: Comedic Personas for Sketch (Online)",
+      "performer": "Creating Characters That Stick: Comedic Personas for Sketch (Online)",
+      "date": "2027-05-06",
+      "end_date": "2027-05-06",
+      "url": "https://dcimprov-com.seatengine.com/events/146095",
+      "showtimes": [],
+      "id": "improv:/events/146095",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -1024,6 +1581,28 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Kunal Kamra: Standing Up",
+      "performer": "Kunal Kamra: Standing Up",
+      "date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "url": "https://dcimprov-com.seatengine.com/events/144743",
+      "showtimes": [],
+      "id": "improv:/events/144743",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Ahren Belisle",
+      "performer": "Ahren Belisle",
+      "date": "2027-05-13",
+      "end_date": "2027-05-13",
+      "url": "https://dcimprov-com.seatengine.com/events/148673",
+      "showtimes": [],
+      "id": "improv:/events/148673",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Casey Rocket",
       "performer": "Casey Rocket",
@@ -1044,6 +1623,17 @@
       "showtimes": [],
       "id": "magoobys:/events/145690",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Iain Stirling",
+      "performer": "Iain Stirling",
+      "date": "2027-05-18",
+      "end_date": "2027-05-18",
+      "url": "https://dcimprov-com.seatengine.com/events/144727",
+      "showtimes": [],
+      "id": "improv:/events/144727",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
@@ -1090,6 +1680,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Mario Adrion",
+      "performer": "Mario Adrion",
+      "date": "2027-05-21",
+      "end_date": "2027-05-23",
+      "url": "https://dcimprov-com.seatengine.com/events/147347",
+      "showtimes": [],
+      "id": "improv:/events/147347",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Trey Kennedy",
       "performer": "Trey Kennedy",
@@ -1112,6 +1713,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "Ania Magliano: Peach Fuzz",
+      "performer": "Ania Magliano: Peach Fuzz",
+      "date": "2027-05-24",
+      "end_date": "2027-05-24",
+      "url": "https://dcimprov-com.seatengine.com/events/146915",
+      "showtimes": [],
+      "id": "improv:/events/146915",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Amir K",
       "performer": "Amir K",
@@ -1121,6 +1733,17 @@
       "showtimes": [],
       "id": "loft:/events/144295",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Nataly Aukar",
+      "performer": "Nataly Aukar",
+      "date": "2027-06-02",
+      "end_date": "2027-06-03",
+      "url": "https://dcimprov-com.seatengine.com/events/148066",
+      "showtimes": [],
+      "id": "improv:/events/148066",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "loft",
@@ -1176,6 +1799,17 @@
       "showtimes": [],
       "id": "loft:/events/145316",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Joe Dombrowski",
+      "performer": "Joe Dombrowski",
+      "date": "2027-06-10",
+      "end_date": "2027-06-12",
+      "url": "https://dcimprov-com.seatengine.com/events/145387",
+      "showtimes": [],
+      "id": "improv:/events/145387",
+      "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
       "venue": "magoobys",
