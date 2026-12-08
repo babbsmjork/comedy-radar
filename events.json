@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-08T03:48:23.573096+00:00",
+  "updated_at": "2026-12-08T03:58:30.341817+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-08T03:48:23.573096+00:00",
+      "last_success": "2026-12-08T03:58:30.341817+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-08T03:48:23.573096+00:00",
+      "last_success": "2026-12-08T03:58:30.341817+00:00",
       "count": 74
     },
     "improv": {
-      "last_success": "2026-12-08T03:48:23.573096+00:00",
+      "last_success": "2026-12-08T03:58:30.341817+00:00",
       "count": 57
     },
     "port": {
@@ -21,7 +21,7 @@
       "count": 5
     },
     "hall": {
-      "error": "No recognizable event dates after browser rendering"
+      "error": "No individually dated Hall calendar cards parsed"
     },
     "arena": {
       "error": "Partial coverage: 16 of 17 detail links parsed; full schedule not verified (0 fetch errors)",
