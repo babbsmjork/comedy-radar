@@ -296,6 +296,103 @@ def rendered_html(browser,url,pattern,expand=False):
         page.close()
 
 
+def hall_calendar_cards(html, url):
+    """Find dates in individual calendar cards, never in a neighboring event."""
+    soup = BeautifulSoup(html, 'html.parser')
+    pattern = r'/events/detail/[^/]+/?'
+    cards = {}
+    for a in soup.find_all('a', href=True):
+        link = urljoin(url, a['href'])
+        if not same_site(link, url) or not re.fullmatch(pattern, urlsplit(link).path):
+            continue
+        title = ' '.join(a.stripped_strings)
+        if not title or re.fullmatch(r'(?:more info|buy tickets|learn more|details|read more)', title, re.I):
+            continue
+        # A card may have two links to the same event, but must not contain other events.
+        for parent in list(a.parents)[:9]:
+            if parent.name in ('body', 'html', '[document]'):
+                break
+            paths = {urlsplit(x).path.rstrip('/') for x in event_links(parent, url, pattern)}
+            if len(paths) > 1:
+                break
+            text = re.sub(r'\s+', ' ', parent.get_text(' ', strip=True))
+            dates = dates_in(text)
+            if dates:
+                key = urlsplit(link).path.rstrip('/')
+                if key not in cards or a.find_parent(['h2','h3','h4']):
+                    cards[key] = (title, dates, link)
+                break
+    return cards
+
+
+def hall_detail_evidence(html, title):
+    soup = BeautifulSoup(html, 'html.parser')
+    # Prefer the actual event description, not site-wide navigation or related events.
+    for h in soup.find_all(['h2','h3','h4']):
+        if re.fullmatch(r'Event Details', h.get_text(' ', strip=True), re.I):
+            pieces=[]
+            for node in h.next_elements:
+                if getattr(node, 'name', None) in ('h1','h2','h3','h4'):
+                    break
+                if isinstance(node, str) and node.parent.name not in ('script','style'):
+                    pieces.append(str(node))
+                if len(pieces)>400:
+                    break
+            return ' '.join(pieces)
+    desc = [BeautifulSoup(str(e.get('description') or ''), 'html.parser').get_text(' ', strip=True) for e in json_events(soup)]
+    if any(desc): return ' '.join(desc)
+    meta = soup.find('meta', attrs={'name':'description'}) or soup.find('meta',property='og:description')
+    return meta.get('content','') if meta else ''
+
+
+def collect_hall(url, venue, today):
+    from playwright.sync_api import sync_playwright
+    pattern = r'/events/detail/[^/]+/?'
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(headless=True)
+        try:
+            html=rendered_html(browser,url,pattern,expand=True)
+            cards=hall_calendar_cards(html,url)
+            links=event_links(BeautifulSoup(html,'html.parser'),url,pattern)
+            print(f'hall: {len(cards)} dated calendar cards, {len(links)} detail links',flush=True)
+            if not cards:
+                # Print short text from a few cards to diagnose layout differences.
+                soup=BeautifulSoup(html,'html.parser')
+                for a in soup.find_all('a',href=True):
+                    if re.fullmatch(pattern,urlsplit(urljoin(url,a['href'])).path) and a.get_text(' ',strip=True):
+                        print('hall calendar sample:',a.parent.parent.get_text(' ',strip=True)[:400],flush=True)
+                        break
+                raise RuntimeError('No individually dated Hall calendar cards parsed')
+            rows=[]; errors=0; checked=0; uncertain=0
+            for key,(title,dates,link) in sorted(cards.items()):
+                future=[d for d in dates if d>=today]
+                if not future: continue
+                if EXCLUDE.search(title) or NOT_STANDUP.search(title): continue
+                try:
+                    raw=get(link)
+                    evidence=hall_detail_evidence(raw,title)
+                    # Strong stand-up evidence, not merely a reference to comedy in a bio.
+                    if not evidence and not STANDUP.search(title):
+                        evidence=hall_detail_evidence(rendered_html(browser,link,pattern),title)
+                    checked+=1
+                    if not evidence and not STANDUP.search(title):
+                        uncertain+=1
+                        print(f'hall: no event description for {key}',flush=True)
+                        continue
+                    if not STANDUP.search(title+' '+evidence): continue
+                    if re.search(r'\b(?:improv show|improvised comedy|sketch comedy (?:show|trio|group)|comedy sketch troupe|sketch comedy troupe)\b',evidence,re.I) and not re.search(r'\bstand[\s-]*up (?:show|tour|special)\b',title,re.I): continue
+                    rows.append({'venue':venue,'title':title,'performer':title,'date':future[0],'end_date':future[-1],'url':link,'showtimes':[],'id':f'{venue}:{key}'})
+                    print(f'hall: eligible {title} / {future[0]}',flush=True)
+                except Exception as exc:
+                    errors+=1
+                    print(f'hall: detail unavailable: {str(exc)[:150]}',flush=True)
+                    if '403' in str(exc) or '429' in str(exc) or 'disallowed' in str(exc): break
+                time.sleep(.4)
+            return rows, f'Partial coverage: {len(cards)} dated cards, {checked} detail checks, {errors} fetch errors, {uncertain} missing descriptions; full schedule unverified'
+        finally:
+            browser.close()
+
+
 def collect_rendered_venue(url,venue,today):
     from playwright.sync_api import sync_playwright
     pattern=r'/shows/[^/]+/?' if venue=='drafthouse' else r'/events/detail/[^/]+/?'
@@ -440,7 +537,9 @@ def main():
             partial = None
             if venue == 'port':
                 raise RuntimeError('Automatic access blocked by venue and ticket provider; awaiting approved source')
-            elif venue in ('drafthouse', 'hall'):
+            elif venue == 'hall':
+                rows, partial = collect_hall(url, venue, today)
+            elif venue == 'drafthouse':
                 rows, partial = collect_rendered_venue(url, venue, today)
             elif venue == 'arena':
                 rows, partial = collect_detail_venue(url, venue, today)
