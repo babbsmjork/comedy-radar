@@ -1,7 +1,7 @@
 """Comedy Radar: initial SeatEngine venue collector. Run from repository root."""
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
@@ -13,12 +13,14 @@ from bs4 import BeautifulSoup
 SOURCES = {
     'magoobys': 'https://www.magoobysjokehouse.com/events',
     'loft': 'https://www.dccomedyloft.com/events',
+    'improv': 'https://dcimprov-com.seatengine.com/events',
+    'port': 'https://portcomedy.com/calendar/',
 }
 ET = ZoneInfo('America/New_York')
 UA = 'ComedyRadarPersonalCalendar/1.0'
 DATE = re.compile(r'\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[,\s]+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+(\d{1,2})[,]?\s+(20\d{2})\b', re.I)
 TIME = re.compile(r'\b\d{1,2}:\d{2}\s*[AP]M\b', re.I)
-EXCLUDE = re.compile(r'\b(?:open\s*mic|new talent|comedian of the year|comedy school|murder mystery|jazz|concert|karaoke|magic show|trivia|podcast|improv jam|showcase|comedy competition|comedy contest|back outside comedy show|yolks on you|idiot.s guide to wine|comedy brunch)\b', re.I)
+EXCLUDE = re.compile(r'\b(?:open\s*mic|new talent|comedian of the year|comedy school|murder mystery|jazz|concert|karaoke|magic show|trivia|podcast|improv jam|showcase|perfect liars club|date night|comedy competition|comedy contest|back outside comedy show|yolks on you|idiot.s guide to wine|comedy brunch)\b', re.I)
 COMEDY = re.compile(r'\b(?:stand[\s-]*up|comedian|comic|comedy)\b', re.I)
 
 def get(url):
@@ -88,6 +90,12 @@ def parse_seatengine(html, url, venue, today):
         if venue == 'magoobys':
             if not re.search(r'Show Type\s*:\s*Stand[\s-]*Up', text, re.I):
                 continue
+        elif venue == 'improv':
+            bio = re.split(r'All sales are final|Admission Policies', text, maxsplit=1, flags=re.I)[0]
+            if re.search(r'\b(?:off.site|tally ho theater|lincoln.s cottage)\b', title + ' ' + bio, re.I):
+                continue
+            if not COMEDY.search(bio):
+                continue
         elif not COMEDY.search(text):
             continue
         # Retain named solo acts (including single-word stage names) and named bills.
@@ -107,6 +115,69 @@ def parse_seatengine(html, url, venue, today):
     return list({r['id']: r for r in rows}.values())
 
 
+
+PORT_SKIP = re.compile(r"captain.s quarters|best on broadway|the boiler room|new material night|open mic|showcase|^buy tickets$|^sold out$|^tickets$|^more info$|^get tickets$", re.I)
+MONTH_YEAR = re.compile(r'^(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})$', re.I)
+
+def parse_port(html, url, venue, today):
+    soup = BeautifulSoup(html, 'html.parser')
+    performances = {}
+    calendar_tables = 0
+    for table in soup.find_all('table'):
+        caption = table.find('caption')
+        month = MONTH_YEAR.fullmatch(caption.get_text(' ', strip=True)) if caption else None
+        if not month:
+            for t in table.find_all_previous(string=True):
+                month = MONTH_YEAR.fullmatch(str(t).strip())
+                if month:
+                    break
+        if not month:
+            continue
+        cells = table.find_all('td')
+        if not cells:
+            continue
+        calendar_tables += 1
+        for cell in cells:
+            # Date is the first displayed number in a calendar cell.
+            raw = cell.get_text(' ', strip=True)
+            day = re.match(r'^(\d{1,2})(?!\d)', raw)
+            if not day:
+                continue
+            try:
+                date = datetime.strptime(f'{month[1]} {day[1]} {month[2]}', '%B %d %Y').date().isoformat()
+            except ValueError:
+                continue
+            if date < today:
+                continue
+            for a in cell.find_all('a', href=True):
+                title = ' '.join(a.stripped_strings)
+                ticket = urljoin(url, a['href'])
+                host = urlsplit(ticket).hostname or ''
+                if not (host == 'seetickets.us' or host.endswith('.seetickets.us')):
+                    continue
+                if not title or PORT_SKIP.search(title) or EXCLUDE.search(title) or TIME.fullmatch(title):
+                    continue
+                if not re.search(r'[A-Za-z]', title):
+                    continue
+                performances.setdefault(title, {}).setdefault(date, ticket)
+    if not calendar_tables or not performances:
+        raise RuntimeError('Port calendar table or eligible performers not found; retaining prior listings')
+    rows = []
+    for title, dates in performances.items():
+        # Group consecutive dates, not separate visits months apart.
+        groups = []
+        for date in sorted(dates):
+            if groups and datetime.fromisoformat(date)-datetime.fromisoformat(groups[-1][-1]) <= timedelta(days=1):
+                groups[-1].append(date)
+            else:
+                groups.append([date])
+        for group in groups:
+            first, last = group[0], group[-1]
+            rows.append({'venue': venue, 'title': title, 'performer': title, 'date': first, 'end_date': last,
+                         'url': dates[first], 'showtimes': [], 'id': f'{venue}:{title.casefold()}:{last}'})
+    return rows
+
+
 def main():
     path = Path('events.json')
     old = json.loads(path.read_text()) if path.exists() else {'events': [], 'sources': {}}
@@ -117,7 +188,8 @@ def main():
     status = dict(old.get('sources', {}))
     for venue, url in SOURCES.items():
         try:
-            rows = parse_seatengine(get(url), url, venue, today)
+            parser = parse_port if venue == 'port' else parse_seatengine
+            rows = parser(get(url), url, venue, today)
             for row in rows:
                 row['first_seen'] = prior.get(row['id'], {}).get('first_seen', now)
             events = [r for r in events if r['venue'] != venue] + rows
