@@ -1,9 +1,10 @@
 """Comedy Radar: initial SeatEngine venue collector. Run from repository root."""
 import json
 import re
+import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, urldefrag
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
@@ -14,7 +15,10 @@ SOURCES = {
     'magoobys': 'https://www.magoobysjokehouse.com/events',
     'loft': 'https://www.dccomedyloft.com/events',
     'improv': 'https://dcimprov-com.seatengine.com/events',
-    'port': 'https://portcomedy.com/calendar/',
+    'port': 'https://www.eventim.us/event/tickets/wafform.aspx?_act=fullsearchv3&s=The+Port+Comedy+Club&v3=yes',
+    'drafthouse': 'https://arlingtondrafthouse.com/calendar',
+    'hall': 'https://www.capitalonehall.com/events-tickets',
+    'arena': 'https://www.capitalonearena.com/events/',
 }
 ET = ZoneInfo('America/New_York')
 UA = 'ComedyRadarPersonalCalendar/1.0'
@@ -178,6 +182,171 @@ def parse_port(html, url, venue, today):
     return rows
 
 
+
+# Experimental adapters. They intentionally retain prior records on partial coverage.
+# All downloads go through get(), including robots.txt checks and HTTP errors.
+FULL_DATE = re.compile(r'\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2}),?\s+(20\d{2})\b', re.I)
+STANDUP = re.compile(r'\b(?:stand[\s-]*up|comedian[s]?|comedy tour|comedy special|comedy club|headlining comic|standup sets)\b', re.I)
+NOT_STANDUP = re.compile(r'\b(?:improv(?:isation(?:al)?)?|magic show|murder mystery|film screening|movie festival|live podcast|drag show|open mic|comedy musical)\b', re.I)
+
+def same_site(a,b):
+    return (urlsplit(a).hostname or '').removeprefix('www.') == (urlsplit(b).hostname or '').removeprefix('www.')
+
+def dates_in(text):
+    out = set()
+    for m in FULL_DATE.finditer(text):
+        try:
+            out.add(datetime.strptime(f'{m[1][:3]} {m[2]} {m[3]}','%b %d %Y').date().isoformat())
+        except ValueError:
+            pass
+    return sorted(out)
+
+def json_events(soup):
+    def walk(obj):
+        if isinstance(obj, list):
+            for v in obj: yield from walk(v)
+        elif isinstance(obj, dict):
+            types = obj.get('@type', [])
+            if isinstance(types,str): types=[types]
+            if any(str(t).endswith('Event') for t in types): yield obj
+            for v in obj.values():
+                if isinstance(v,(dict,list)): yield from walk(v)
+    for tag in soup.select('script[type="application/ld+json"]'):
+        try: yield from walk(json.loads(tag.get_text()))
+        except (ValueError, TypeError): continue
+
+def event_links(soup,url,pattern):
+    out=set()
+    for a in soup.find_all('a',href=True):
+        href=urldefrag(urljoin(url,a['href']))[0]
+        if same_site(href,url) and re.fullmatch(pattern,urlsplit(href).path): out.add(href)
+    return out
+
+def detail_row(html,url,venue,today):
+    soup=BeautifulSoup(html,'html.parser')
+    h=soup.find('h1')
+    title=h.get_text(' ',strip=True) if h else ''
+    dates=set()
+    descriptions=[]
+    for e in json_events(soup):
+        if not title: title=str(e.get('name') or '')
+        descriptions.append(BeautifulSoup(str(e.get('description') or ''),'html.parser').get_text(' ',strip=True))
+        for key in ('startDate','endDate'):
+            value=str(e.get(key,''))
+            if re.match(r'^20\d\d-\d\d-\d\d',value): dates.add(value[:10])
+    for t in soup.select('time[datetime]'):
+        value=t.get('datetime','')
+        if re.match(r'^20\d\d-\d\d-\d\d',value): dates.add(value[:10])
+    # Official detail pages put the event's dates before the Event Details heading.
+    root=soup.find('main') or soup
+    txt=root.get_text(' ',strip=True)
+    if h and title in txt: txt=txt.split(title,1)[1]
+    lead=re.split(r'Event Details|About the (?:show|headliner)|More Events|Related Events|Upcoming shows',txt,maxsplit=1,flags=re.I)[0]
+    if not dates: dates.update(dates_in(lead[:1500]))
+    if not title or not dates: return None,False
+    future=sorted(d for d in dates if d>=today)
+    if not future: return None,True
+    desc=' '.join(descriptions) if any(descriptions) else txt[:8000]
+    if EXCLUDE.search(title) or NOT_STANDUP.search(title) or not STANDUP.search(title+' '+desc): return None,True
+    # Don't confuse an improv production with the stand-up bios of its cast.
+    if re.search(r'\b(?:improv show|improvised (?:show|comedy|stories)|audience suggestions|improv alliance)\b',desc,re.I) and not re.search(r'\bstand[\s-]*up (?:show|tour|special)\b',title,re.I): return None,True
+    return {'venue':venue,'title':title,'performer':title,'date':future[0],'end_date':future[-1],'url':url,'showtimes':[],'id':f'{venue}:{urlsplit(url).path.rstrip("/")}'},True
+
+def collect_detail_venue(url,venue,today):
+    pattern=r'/shows/[^/]+/?' if venue=='drafthouse' else r'/events/detail/[^/]+/?'
+    html=get(url)
+    soup=BeautifulSoup(html,'html.parser')
+    links=event_links(soup,url,pattern)
+    # Try the venue homepage too for promoted events and the published event calendar.
+    home=urljoin(url,'/')
+    if home!=url:
+        try: links.update(event_links(BeautifulSoup(get(home),'html.parser'),home,pattern))
+        except Exception as exc: print(f'{venue}: homepage unavailable: {exc}',flush=True)
+    # Follow actual next-page anchors, not guessed URLs or private endpoints.
+    visited={url,home}; pages=[(url,soup)]
+    while pages and len(visited)<15:
+        current,doc=pages.pop(0)
+        for a in doc.find_all('a',href=True):
+            label=a.get_text(' ',strip=True)
+            if not (('next' in a.get('rel',[])) or re.fullmatch(r'(?:next(?: page)?|see more events|more events|load more)',label,re.I)): continue
+            nxt=urldefrag(urljoin(current,a['href']))[0]
+            if not same_site(nxt,url) or nxt in visited or not nxt.startswith('https://'): continue
+            if urlsplit(nxt).path.rstrip('/')!=urlsplit(url).path.rstrip('/'): continue
+            visited.add(nxt)
+            time.sleep(.4)
+            nxts=BeautifulSoup(get(nxt),'html.parser'); links.update(event_links(nxts,nxt,pattern)); pages.append((nxt,nxts))
+    if not links: raise RuntimeError('No public detail links found on venue calendar')
+    rows=[]; parsed=0; errors=0
+    print(f'{venue}: discovered {len(links)} public event links',flush=True)
+    for link in sorted(links)[:80]:
+        time.sleep(.4)
+        try:
+            row,ok=detail_row(get(link),link,venue,today)
+            parsed+=ok
+            if row: rows.append(row)
+        except Exception as exc:
+            errors+=1; print(f'{venue}: detail unavailable: {str(exc)[:150]}',flush=True)
+            if '403' in str(exc) or '429' in str(exc) or 'disallowed' in str(exc): break
+    if not parsed: raise RuntimeError('No detail pages with recognizable event dates')
+    return rows, f'Partial coverage: {parsed} of {len(links)} detail links parsed; full schedule not verified ({errors} fetch errors)'
+
+def collect_port_provider(url,venue,today):
+    soup=BeautifulSoup(get(url),'html.parser')
+    candidates=[]
+    for a in soup.find_all('a',href=True):
+        href=urljoin(url,a['href']); path=urlsplit(href).path
+        if not same_site(href,url) or not re.search(r'/event/(?:tickets/)?[^/]+(?:/\d+)?/?$',path,re.I): continue
+        if 'wafform.aspx' in path: continue
+        if re.search(r'get tickets|buy tickets',a.get_text(' ',strip=True),re.I): candidates.append(href)
+    candidates=list(dict.fromkeys(candidates))
+    if not candidates: raise RuntimeError('Official ticket-provider search returned no recognizable event links')
+    rows=[]; parsed=0
+    print(f'{venue}: discovered {len(candidates)} ticket links',flush=True)
+    for href in candidates[:50]:
+        time.sleep(.4)
+        try:
+            detail=BeautifulSoup(get(href),'html.parser')
+            txt=detail.get_text(' ',strip=True)
+            # Verify physical venue, not merely the promoter's name.
+            if not re.search(r'813\s+S\.?\s+Broadway',txt,re.I) or 'The Port Comedy Club' not in txt: continue
+            if re.search(r'at Baltimore Soundstage',txt[:450],re.I): continue
+            events=list(json_events(detail))
+            for e in events:
+                name=e.get('name'); date=str(e.get('startDate',''))[:10]
+                if isinstance(name,str) and re.fullmatch(r'20\d\d-\d\d-\d\d',date): break
+            else:
+                # Eventim displays the performer immediately before the full date.
+                name=''; date=''
+                for tag in detail.find_all(string=True):
+                    if re.fullmatch(r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+.+',str(tag).strip()) and dates_in(str(tag)):
+                        date=dates_in(str(tag))[0]
+                        for prev in tag.parent.find_all_previous(['h1','h2','h3','h4'],limit=8):
+                            candidate=prev.get_text(' ',strip=True)
+                            if candidate and candidate!='The Port Comedy Club': name=candidate; break
+                        break
+                if not name:
+                    meta=detail.find('meta',property='og:title')
+                    if meta: 
+                        m=re.search(r'Buy tickets to (.+?) in Baltimore',meta.get('content',''),re.I)
+                        if m: name=m[1]
+            if not name or not date: continue
+            parsed+=1
+            if date<today or PORT_SKIP.search(name) or EXCLUDE.search(name): continue
+            rows.append({'venue':venue,'title':name,'performer':name,'date':date,'end_date':date,'url':href,'showtimes':[],'id':f'{venue}:{name.casefold()}:{date}'})
+        except Exception as exc:
+            print(f'{venue}: ticket detail unavailable: {str(exc)[:150]}',flush=True)
+            if '403' in str(exc) or '429' in str(exc) or 'disallowed' in str(exc): break
+    if not parsed: raise RuntimeError('No verified Port ticket pages with names and dates')
+    # Merge adjacent engagements, including repeat showtimes.
+    grouped=[]
+    for row in sorted(rows,key=lambda r:(r['title'].casefold(),r['date'])):
+        if grouped and grouped[-1]['title'].casefold()==row['title'].casefold() and datetime.fromisoformat(row['date'])-datetime.fromisoformat(grouped[-1]['end_date'])<=timedelta(days=1):
+            grouped[-1]['end_date']=row['date']
+            grouped[-1]['id']=f"{venue}:{row['title'].casefold()}:{row['date']}"
+        else: grouped.append(row)
+    return grouped, f'Partial coverage: official ticket-provider search; pagination not verified ({parsed} ticket details parsed)'
+
+
 def main():
     path = Path('events.json')
     old = json.loads(path.read_text()) if path.exists() else {'events': [], 'sources': {}}
@@ -188,12 +357,23 @@ def main():
     status = dict(old.get('sources', {}))
     for venue, url in SOURCES.items():
         try:
-            parser = parse_port if venue == 'port' else parse_seatengine
-            rows = parser(get(url), url, venue, today)
+            partial = None
+            if venue == 'port':
+                rows, partial = collect_port_provider(url, venue, today)
+            elif venue in ('drafthouse', 'hall', 'arena'):
+                rows, partial = collect_detail_venue(url, venue, today)
+            else:
+                rows = parse_seatengine(get(url), url, venue, today)
             for row in rows:
                 row['first_seen'] = prior.get(row['id'], {}).get('first_seen', now)
-            events = [r for r in events if r['venue'] != venue] + rows
-            status[venue] = {'last_success': now, 'count': len(rows)}
+            if partial:
+                ids = {r['id'] for r in rows}
+                events = [r for r in events if r['id'] not in ids] + rows
+                status[venue] = {**status.get(venue, {}), 'error': partial, 'count': len(rows)}
+                print(f'{venue}: {partial}', flush=True)
+            else:
+                events = [r for r in events if r['venue'] != venue] + rows
+                status[venue] = {'last_success': now, 'count': len(rows)}
             print(f'{venue}: {len(rows)} listings', flush=True)
         except Exception as exc:
             status[venue] = {**status.get(venue, {}), 'error': str(exc)[:250]}
