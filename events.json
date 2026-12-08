@@ -1,20 +1,21 @@
 {
-  "updated_at": "2026-12-08T23:05:47.127126+00:00",
+  "updated_at": "2026-12-08T23:15:15.920533+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-08T23:05:47.127126+00:00",
+      "last_success": "2026-12-08T23:15:15.920533+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-08T23:05:47.127126+00:00",
+      "last_success": "2026-12-08T23:15:15.920533+00:00",
       "count": 75
     },
     "improv": {
-      "last_success": "2026-12-08T23:05:47.127126+00:00",
+      "last_success": "2026-12-08T23:15:15.920533+00:00",
       "count": 57
     },
     "port": {
-      "error": "403 Client Error: Forbidden for url: https://killingtonight.com/robots.txt"
+      "last_success": "2026-12-08T23:15:15.920533+00:00",
+      "count": 11
     },
     "drafthouse": {
       "error": "Partial coverage: 28 of 28 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
@@ -75,6 +76,28 @@
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
+      "venue": "port",
+      "title": "Matt Pennington",
+      "performer": "Matt Pennington",
+      "date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "url": "https://wl.seetickets.us/event/matt-pennington/706533?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Thu Dec 10, 8:00 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2026-12-10T20:00",
+          "date": "2026-12-10",
+          "time": "8:00 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-11-0100-matt-pennington",
+          "ticket_url": "https://wl.seetickets.us/event/matt-pennington/706533?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:matt pennington:2026-12-10",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
+    },
+    {
       "venue": "drafthouse",
       "title": "Carmen Lynch",
       "performer": "Carmen Lynch",
@@ -95,6 +118,52 @@
       "showtimes": [],
       "id": "improv:/events/124019",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Gabby Bryan",
+      "performer": "Gabby Bryan",
+      "date": "2026-12-11",
+      "end_date": "2026-12-12",
+      "url": "https://wl.seetickets.us/event/Gabby-Bryan/675086?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Dec 11, 7:30 PM",
+        "Fri Dec 11, 9:45 PM",
+        "Sat Dec 12, 7:00 PM",
+        "Sat Dec 12, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2026-12-11T19:30",
+          "date": "2026-12-11",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-12-0030-gabby-bryan",
+          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675086?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-11T21:45",
+          "date": "2026-12-11",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-12-0245-gabby-bryan",
+          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675085?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-12T19:00",
+          "date": "2026-12-12",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-13-0000-gabby-bryan",
+          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675087?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-12T21:30",
+          "date": "2026-12-12",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-13-0230-gabby-bryan",
+          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675088?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:gabby bryan:2026-12-11",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "magoobys",
@@ -194,6 +263,60 @@
       "showtimes": [],
       "id": "loft:/events/139999",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Usama Siddiquee",
+      "performer": "Usama Siddiquee",
+      "date": "2026-12-17",
+      "end_date": "2026-12-19",
+      "url": "https://wl.seetickets.us/event/usama-siddiquee/690246?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Thu Dec 17, 8:00 PM",
+        "Fri Dec 18, 7:30 PM",
+        "Fri Dec 18, 9:45 PM",
+        "Sat Dec 19, 7:00 PM",
+        "Sat Dec 19, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2026-12-17T20:00",
+          "date": "2026-12-17",
+          "time": "8:00 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-18-0100-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/usama-siddiquee/690246?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-18T19:30",
+          "date": "2026-12-18",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0030-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690247?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-18T21:45",
+          "date": "2026-12-18",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0245-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690249?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-19T19:00",
+          "date": "2026-12-19",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-20-0000-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690250?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-19T21:30",
+          "date": "2026-12-19",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-20-0230-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690248?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:usama siddiquee:2026-12-17",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "loft",
@@ -513,6 +636,60 @@
       "showtimes": [],
       "id": "loft:/events/140427",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Rory Scovel",
+      "performer": "Rory Scovel",
+      "date": "2027-01-14",
+      "end_date": "2027-01-16",
+      "url": "https://wl.seetickets.us/event/rory-scovel/712058?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Thu Jan 14, 8:00 PM",
+        "Fri Jan 15, 7:30 PM",
+        "Fri Jan 15, 9:45 PM",
+        "Sat Jan 16, 7:00 PM",
+        "Sat Jan 16, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-01-14T20:00",
+          "date": "2027-01-14",
+          "time": "8:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/rory-scovel/712058?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-15T19:30",
+          "date": "2027-01-15",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712059?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-15T21:45",
+          "date": "2027-01-15",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712061?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-16T19:00",
+          "date": "2027-01-16",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712063?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-16T21:30",
+          "date": "2027-01-16",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712064?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:rory scovel:2027-01-14",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "drafthouse",
@@ -1142,6 +1319,52 @@
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
+      "venue": "port",
+      "title": "Luke Abranches",
+      "performer": "Luke Abranches",
+      "date": "2027-02-26",
+      "end_date": "2027-02-27",
+      "url": "https://wl.seetickets.us/event/luke-abranches/712053?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Feb 26, 7:30 PM",
+        "Fri Feb 26, 9:45 PM",
+        "Sat Feb 27, 7:00 PM",
+        "Sat Feb 27, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-02-26T19:30",
+          "date": "2027-02-26",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/luke-abranches/712053?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-26T21:45",
+          "date": "2027-02-26",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Luke-Abranches/712054?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-27T19:00",
+          "date": "2027-02-27",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Luke-Abranches/712055?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-27T21:30",
+          "date": "2027-02-27",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Luke-Abranches/712056?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:luke abranches:2027-02-26",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
+    },
+    {
       "venue": "improv",
       "title": "Family Comedy Show starring Greg Warren",
       "performer": "Family Comedy Show starring Greg Warren",
@@ -1241,6 +1464,52 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "port",
+      "title": "Jeremiah Watkins",
+      "performer": "Jeremiah Watkins",
+      "date": "2027-03-05",
+      "end_date": "2027-03-06",
+      "url": "https://wl.seetickets.us/event/jeremiah-watkins/712074?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Mar 5, 7:30 PM",
+        "Fri Mar 5, 9:45 PM",
+        "Sat Mar 6, 7:00 PM",
+        "Sat Mar 6, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-03-05T19:30",
+          "date": "2027-03-05",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/jeremiah-watkins/712074?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-05T21:45",
+          "date": "2027-03-05",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Jeremiah-Watkins/712076?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-06T19:00",
+          "date": "2027-03-06",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Jeremiah-Watkins/712077?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-06T21:30",
+          "date": "2027-03-06",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Jeremiah-Watkins/712078?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:jeremiah watkins:2027-03-05",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
+    },
+    {
       "venue": "drafthouse",
       "title": "Samuel Comroe",
       "performer": "Samuel Comroe",
@@ -1338,6 +1607,52 @@
       "showtimes": [],
       "id": "loft:/events/148602",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Jourdain Fisher",
+      "performer": "Jourdain Fisher",
+      "date": "2027-03-12",
+      "end_date": "2027-03-13",
+      "url": "https://wl.seetickets.us/event/jourdain-fisher/712048?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Mar 12, 7:30 PM",
+        "Fri Mar 12, 9:45 PM",
+        "Sat Mar 13, 7:00 PM",
+        "Sat Mar 13, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-03-12T19:30",
+          "date": "2027-03-12",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/jourdain-fisher/712048?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-12T21:45",
+          "date": "2027-03-12",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Jourdain-Fisher/712049?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-13T19:00",
+          "date": "2027-03-13",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Jourdain-Fisher/712050?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-13T21:30",
+          "date": "2027-03-13",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Jourdain-Fisher/712051?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:jourdain fisher:2027-03-12",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "improv",
@@ -1505,6 +1820,52 @@
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
+      "venue": "port",
+      "title": "Erica Rhodes",
+      "performer": "Erica Rhodes",
+      "date": "2027-03-26",
+      "end_date": "2027-03-27",
+      "url": "https://wl.seetickets.us/event/erica-rhodes/689222?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Mar 26, 7:30 PM",
+        "Fri Mar 26, 9:45 PM",
+        "Sat Mar 27, 7:00 PM",
+        "Sat Mar 27, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-03-26T19:30",
+          "date": "2027-03-26",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/erica-rhodes/689222?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-26T21:45",
+          "date": "2027-03-26",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Erica-Rhodes/689226?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-27T19:00",
+          "date": "2027-03-27",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Erica-Rhodes/689227?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-03-27T21:30",
+          "date": "2027-03-27",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Erica-Rhodes/689229?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:erica rhodes:2027-03-26",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Jeff Dye",
       "performer": "Jeff Dye",
@@ -1558,6 +1919,60 @@
       "showtimes": [],
       "id": "improv:/events/145740",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Felipe Esparza",
+      "performer": "Felipe Esparza",
+      "date": "2027-04-01",
+      "end_date": "2027-04-03",
+      "url": "https://wl.seetickets.us/event/felipe-esparza/708341?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Thu Apr 1, 8:00 PM",
+        "Fri Apr 2, 7:30 PM",
+        "Fri Apr 2, 9:45 PM",
+        "Sat Apr 3, 7:00 PM",
+        "Sat Apr 3, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-04-01T20:00",
+          "date": "2027-04-01",
+          "time": "8:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/felipe-esparza/708341?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-04-02T19:30",
+          "date": "2027-04-02",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Felipe-Esparza/708344?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-04-02T21:45",
+          "date": "2027-04-02",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Felipe-Esparza/708345?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-04-03T19:00",
+          "date": "2027-04-03",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Felipe-Esparza/708346?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-04-03T21:30",
+          "date": "2027-04-03",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Felipe-Esparza/708347?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:felipe esparza:2027-04-01",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "magoobys",
@@ -1747,6 +2162,52 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "port",
+      "title": "Robert Kelly",
+      "performer": "Robert Kelly",
+      "date": "2027-04-16",
+      "end_date": "2027-04-17",
+      "url": "https://wl.seetickets.us/event/robert-kelly/712080?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Apr 16, 7:30 PM",
+        "Fri Apr 16, 9:45 PM",
+        "Sat Apr 17, 7:00 PM",
+        "Sat Apr 17, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-04-16T19:30",
+          "date": "2027-04-16",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/robert-kelly/712080?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-04-16T21:45",
+          "date": "2027-04-16",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Robert-Kelly/712082?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-04-17T19:00",
+          "date": "2027-04-17",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Robert-Kelly/712084?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-04-17T21:30",
+          "date": "2027-04-17",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Robert-Kelly/712085?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:robert kelly:2027-04-16",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Brendan Sagalow",
       "performer": "Brendan Sagalow",
@@ -1877,6 +2338,52 @@
       "showtimes": [],
       "id": "loft:/events/144825",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Hassan Phills",
+      "performer": "Hassan Phills",
+      "date": "2027-05-07",
+      "end_date": "2027-05-08",
+      "url": "https://wl.seetickets.us/event/hassan-phills/712065?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri May 7, 7:30 PM",
+        "Fri May 7, 9:45 PM",
+        "Sat May 8, 7:00 PM",
+        "Sat May 8, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-05-07T19:30",
+          "date": "2027-05-07",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/hassan-phills/712065?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-05-07T21:45",
+          "date": "2027-05-07",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Hassan-Phills/712068?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-05-08T19:00",
+          "date": "2027-05-08",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Hassan-Phills/712069?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-05-08T21:30",
+          "date": "2027-05-08",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Hassan-Phills/712071?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:hassan phills:2027-05-07",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "improv",
