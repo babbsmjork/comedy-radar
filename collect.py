@@ -15,7 +15,7 @@ SOURCES = {
     'magoobys': 'https://www.magoobysjokehouse.com/events',
     'loft': 'https://www.dccomedyloft.com/events',
     'improv': 'https://dcimprov-com.seatengine.com/events',
-    'port': 'https://www.eventim.us/event/tickets/wafform.aspx?_act=fullsearchv3&s=The+Port+Comedy+Club&v3=yes',
+    'port': 'https://killingtonight.com/api/v1/cities/baltimore',
     'drafthouse': 'https://arlingtondrafthouse.com/calendar',
     'hall': 'https://www.capitalonehall.com/events-tickets',
     'arena': 'https://www.capitalonearena.com/events/',
@@ -592,61 +592,104 @@ def collect_detail_venue(url,venue,today):
     if not parsed: raise RuntimeError('No detail pages with recognizable event dates')
     return rows, f'Partial coverage: {parsed} of {len(links)} detail links parsed; full schedule not verified ({errors} fetch errors)'
 
-def collect_port_provider(url,venue,today):
-    soup=BeautifulSoup(get(url),'html.parser')
-    candidates=[]
-    for a in soup.find_all('a',href=True):
-        href=urljoin(url,a['href']); path=urlsplit(href).path
-        if not same_site(href,url) or not re.search(r'/event/(?:tickets/)?[^/]+(?:/\d+)?/?$',path,re.I): continue
-        if 'wafform.aspx' in path: continue
-        if re.search(r'get tickets|buy tickets',a.get_text(' ',strip=True),re.I): candidates.append(href)
-    candidates=list(dict.fromkeys(candidates))
-    if not candidates: raise RuntimeError('Official ticket-provider search returned no recognizable event links')
-    rows=[]; parsed=0
-    print(f'{venue}: discovered {len(candidates)} ticket links',flush=True)
-    for href in candidates[:50]:
-        time.sleep(.4)
-        try:
-            detail=BeautifulSoup(get(href),'html.parser')
-            txt=detail.get_text(' ',strip=True)
-            # Verify physical venue, not merely the promoter's name.
-            if not re.search(r'813\s+S\.?\s+Broadway',txt,re.I) or 'The Port Comedy Club' not in txt: continue
-            if re.search(r'at Baltimore Soundstage',txt[:450],re.I): continue
-            events=list(json_events(detail))
-            for e in events:
-                name=e.get('name'); date=str(e.get('startDate',''))[:10]
-                if isinstance(name,str) and re.fullmatch(r'20\d\d-\d\d-\d\d',date): break
-            else:
-                # Eventim displays the performer immediately before the full date.
-                name=''; date=''
-                for tag in detail.find_all(string=True):
-                    if re.fullmatch(r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+.+',str(tag).strip()) and dates_in(str(tag)):
-                        date=dates_in(str(tag))[0]
-                        for prev in tag.parent.find_all_previous(['h1','h2','h3','h4'],limit=8):
-                            candidate=prev.get_text(' ',strip=True)
-                            if candidate and candidate!='The Port Comedy Club': name=candidate; break
-                        break
-                if not name:
-                    meta=detail.find('meta',property='og:title')
-                    if meta: 
-                        m=re.search(r'Buy tickets to (.+?) in Baltimore',meta.get('content',''),re.I)
-                        if m: name=m[1]
-            if not name or not date: continue
-            parsed+=1
-            if date<today or PORT_SKIP.search(name) or EXCLUDE.search(name): continue
-            rows.append({'venue':venue,'title':name,'performer':name,'date':date,'end_date':date,'url':href,'showtimes':[],'id':f'{venue}:{name.casefold()}:{date}'})
-        except Exception as exc:
-            print(f'{venue}: ticket detail unavailable: {str(exc)[:150]}',flush=True)
-            if '403' in str(exc) or '429' in str(exc) or 'disallowed' in str(exc): break
-    if not parsed: raise RuntimeError('No verified Port ticket pages with names and dates')
-    # Merge adjacent engagements, including repeat showtimes.
-    grouped=[]
-    for row in sorted(rows,key=lambda r:(r['title'].casefold(),r['date'])):
-        if grouped and grouped[-1]['title'].casefold()==row['title'].casefold() and datetime.fromisoformat(row['date'])-datetime.fromisoformat(grouped[-1]['end_date'])<=timedelta(days=1):
-            grouped[-1]['end_date']=row['date']
-            grouped[-1]['id']=f"{venue}:{row['title'].casefold()}:{row['date']}"
-        else: grouped.append(row)
-    return grouped, f'Partial coverage: official ticket-provider search; pagination not verified ({parsed} ticket details parsed)'
+PORT_CALENDAR_URL = 'https://portcomedy.com/calendar/'
+PORT_OFFSITE_TICKET_IDS = {'690855'}  # David Cross, Dec 12 2026, at Baltimore Soundstage.
+
+
+def port_https_url(value, domain):
+    if not isinstance(value, str):
+        return None
+    parts = urlsplit(value)
+    host = parts.hostname or ''
+    if parts.scheme == 'https' and (host == domain or host.endswith('.' + domain)):
+        return value
+    return None
+
+
+def parse_port_feed(payload, venue, today):
+    if not isinstance(payload, dict) or not isinstance(payload.get('shows'), list):
+        raise ValueError('Unexpected Killing Tonight feed format; retaining prior listings')
+    city = payload.get('city')
+    if not isinstance(city, dict) or city.get('slug') != 'baltimore' or city.get('timezone') != ET.key:
+        raise ValueError('Unexpected Killing Tonight city or timezone; retaining prior listings')
+    performances = {}
+    for show in payload['shows']:
+        if not isinstance(show, dict) or not isinstance(show.get('venue'), dict):
+            continue
+        actual_venue = ' '.join(str(show['venue'].get('name') or '').casefold().split())
+        if actual_venue.removeprefix('the ') != 'port comedy club':
+            continue
+        title = ' '.join(str(show.get('name') or '').split())
+        if not title or PORT_SKIP.search(title) or EXCLUDE.search(title):
+            continue
+        ticket_url = port_https_url(show.get('ticket_url'), 'seetickets.us')
+        if ticket_url and urlsplit(ticket_url).path.rstrip('/').split('/')[-1] in PORT_OFFSITE_TICKET_IDS:
+            continue
+        # Some off-site promotions are attributed to the Port by the feed.
+        if re.search(r'baltimore soundstage|off[ -]site', title, re.I):
+            continue
+        if title.casefold() == 'david cross' and show.get('date') == '2026-12-12':
+            continue
+        comics = show.get('comedians')
+        if not isinstance(comics, list) or not any(
+            isinstance(c, dict) and isinstance(c.get('name'), str) and c['name'].strip()
+            and not PORT_SKIP.search(c['name']) and not EXCLUDE.search(c['name']) for c in comics
+        ):
+            continue
+        source_url = port_https_url(show.get('url'), 'killingtonight.com')
+        start_local = show.get('start_local')
+        if not isinstance(start_local, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}', start_local):
+            raise ValueError('Missing or invalid Port showtime; retaining prior listings')
+        start = datetime.fromisoformat(start_local)
+        day = start.date().isoformat()
+        if day < today:
+            continue
+        if day != show.get('date') or not source_url:
+            raise ValueError('Port listing date or attribution URL is invalid; retaining prior listings')
+        key = (title.casefold(), start_local)
+        item = {'start_local': start_local, 'date': day,
+                'time': start.strftime('%I:%M %p').lstrip('0'),
+                'source_url': source_url, 'ticket_url': ticket_url}
+        if key not in performances or (ticket_url and not performances[key][1]['ticket_url']):
+            performances[key] = (title, item)
+    if not performances:
+        raise RuntimeError('No eligible Port showtimes in Killing Tonight feed; retaining prior listings')
+
+    # Keep the existing card shape: one card per comic and run of adjacent days.
+    rows = []
+    for title, show in sorted(performances.values(), key=lambda p: (p[0].casefold(), p[1]['start_local'])):
+        day = show['date']
+        row = rows[-1] if rows else None
+        if not row or row['title'].casefold() != title.casefold() or (
+            date.fromisoformat(day) - date.fromisoformat(row['end_date'])
+        ).days > 1:
+            row = {'venue': venue, 'title': title, 'performer': title, 'date': day,
+                   'end_date': day, 'url': PORT_CALENDAR_URL, 'showtimes': [],
+                   'performances': [], 'id': f'{venue}:{title.casefold()}:{day}'}
+            rows.append(row)
+        row['end_date'] = day
+        if row['url'] == PORT_CALENDAR_URL and show['ticket_url']:
+            row['url'] = show['ticket_url']
+        row['performances'].append(show)
+        label = datetime.fromisoformat(show['start_local']).strftime('%a %b %d').replace(' 0', ' ')
+        row['showtimes'].append(f"{label}, {show['time']}")
+    return rows
+
+
+def collect_port_feed(url, venue, today):
+    return parse_port_feed(json.loads(get(url)), venue, today)
+
+
+def keep_port_engagement_ids(rows, cached):
+    # If yesterday dropped out of a multi-day run, keep its existing identity.
+    used = set()
+    for row in rows:
+        matches = [old for old in cached if old['venue'] == 'port' and old.get('id')
+                   and old['id'] not in used and old['title'].casefold() == row['title'].casefold()
+                   and old['date'] <= row['end_date'] and row['date'] <= old.get('end_date', old['date'])]
+        if matches:
+            row['id'] = min(matches, key=lambda old: (old['id'] != row['id'], old['date']))['id']
+        used.add(row['id'])
 
 
 def main():
@@ -661,7 +704,8 @@ def main():
         try:
             partial = None
             if venue == 'port':
-                raise RuntimeError('Automatic access blocked by venue and ticket provider; awaiting approved source')
+                rows = collect_port_feed(url, venue, today)
+                keep_port_engagement_ids(rows, events)
             elif venue == 'hall':
                 rows, partial = collect_hall(url, venue, today)
             elif venue == 'drafthouse':
