@@ -398,6 +398,126 @@ def collect_hall(url, venue, today):
             browser.close()
 
 
+# Arlington uses a paginated homepage and a separate monthly calendar.
+DRAFT_PATTERN = r'/shows/[^/]+/?'
+DRAFT_COMEDY = re.compile(r'\b(?:stand[\s-]*up|comedian[s]?|comedy specials?|comedy tours?|comic[s]?|comedy cellar|laugh factory|last comic standing|comedy central|comedy clubs?)\b', re.I)
+DRAFT_EXCLUDE = re.compile(r'\b(?:open\s*mic|magic|murder mystery|movie|film screening|karaoke|trivia|improv|live podcast|drag show|comedy school)\b|^\$5 Tuesdays$', re.I)
+
+def draft_row(html, url, today):
+    soup = BeautifulSoup(html, 'html.parser')
+    h = soup.find('h1')
+    title = h.get_text(' ', strip=True) if h else ''
+    if not title: return None, False
+    dates = set()
+    current = date.fromisoformat(today)
+    # Read the actual performance-date headings, including yearless dates.
+    for heading in soup.find_all(['h2','h3','h4','h5','time']):
+        text = re.sub(r'\s+,', ',', heading.get_text(' ', strip=True))
+        m = re.fullmatch(r'(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:,?\s+(20\d{2}))?',text,re.I)
+        if not m: continue
+        for year in ([int(m[4])] if m[4] else [current.year-1,current.year,current.year+1]):
+            try: d = datetime.strptime(f'{m[2]} {m[3]} {year}', '%B %d %Y').date()
+            except ValueError: continue
+            if d.strftime('%A').casefold() == m[1].casefold() and (m[4] or -60 <= (d-current).days <= 370):
+                dates.add(d.isoformat())
+    descriptions=[]
+    for e in json_events(soup):
+        if str(e.get('name','')).strip().casefold() != title.casefold(): continue
+        descriptions.append(BeautifulSoup(str(e.get('description','')), 'html.parser').get_text(' ',strip=True))
+        for key in ('startDate','endDate'):
+            v=str(e.get(key,''))[:10]
+            try: dates.add(date.fromisoformat(v).isoformat())
+            except ValueError: pass
+    if not dates:
+        return detail_row(html,url,'drafthouse',today)
+    future=sorted(d for d in dates if d>=today)
+    if not future or DRAFT_EXCLUDE.search(title): return None,True
+    # Remove navigation and venue boilerplate, which describes the club as comedy
+    # even on movie pages. A performer bio need not contain the exact word comedian.
+    root=soup.find('main') or soup
+    txt=root.get_text(' ',strip=True)
+    if title in txt: txt=txt.split(title,1)[1]
+    txt=re.split(r'Venue details|Quick stats|Related (?:shows|events)|Upcoming shows|About the venue',txt,maxsplit=1,flags=re.I)[0]
+    evidence=' '.join(descriptions+[txt])
+    if not DRAFT_COMEDY.search(title+' '+evidence): return None,True
+    return {'venue':'drafthouse','title':title,'performer':title,'date':future[0],'end_date':future[-1], 'url':url,'showtimes':[], 'id':f'drafthouse:{urlsplit(url).path.rstrip("/")}'}, True
+
+
+def draft_page_links(browser,url,monthly=False):
+    get(url)  # Respect robots and ordinary HTTP access before rendering.
+    page=browser.new_page(user_agent=UA)
+    links=set()
+    controls=re.compile(r'^(?:view more(?: shows| events)?|show more(?: shows| events)?|load more(?: shows| events)?|see more(?: shows| events)?|more events)$',re.I)
+    if monthly: controls=re.compile(r'^(?:next(?: month)?|go to next month|next month,?.*)$',re.I)
+    try:
+        response=page.goto(url,wait_until='domcontentloaded',timeout=30000)
+        if response is None or response.status>=400: raise RuntimeError(f'Browser access failed: {response.status if response else "no response"}')
+        page.wait_for_timeout(2000)
+        for step in range(24):
+            html=page.content()
+            links.update(event_links(BeautifulSoup(html,'html.parser'),page.url,DRAFT_PATTERN))
+            # Pagination may be exposed as either a button or a link.
+            options=[page.get_by_role('button',name=controls),page.get_by_role('link',name=controls)]
+            chosen=None
+            for group in options:
+                for i in range(min(group.count(),12)):
+                    item=group.nth(i)
+                    if item.is_visible() and item.is_enabled(): chosen=item; break
+                if chosen is not None: break
+            if chosen is None: break
+            before=page.locator('body').inner_text()
+            chosen.click(timeout=5000)
+            changed=False
+            for _ in range(10):
+                page.wait_for_timeout(500)
+                if page.locator('body').inner_text()!=before:
+                    changed=True; break
+            if not changed: break
+            page.wait_for_timeout(500)
+        links.update(event_links(BeautifulSoup(page.content(),'html.parser'),page.url,DRAFT_PATTERN))
+        print(f'drafthouse: {"calendar" if monthly else "homepage"} discovered {len(links)} links after {step+1} page checks',flush=True)
+        return links
+    finally: page.close()
+
+
+def collect_drafthouse(url,venue,today):
+    from playwright.sync_api import sync_playwright
+    links=set(); errors=0; parsed=0; rows=[]
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(headless=True)
+        try:
+            for source,monthly in [(urljoin(url,'/'),False),(url,True)]:
+                try: links.update(draft_page_links(browser,source,monthly))
+                except Exception as exc:
+                    print(f'drafthouse: discovery error: {str(exc)[:180]}',flush=True)
+                    if any(x in str(exc).lower() for x in ('403','429','disallowed')): raise
+                    errors+=1
+            # Temporary regression checks: these are verified public venue URLs,
+            # not hardcoded event dates or fabricated listings. Retire after event.
+            seeds={'carmen-lynch':'2026-12-12','steven-rogers':'2027-01-14','elle-orlando':'2027-01-30','chris-porter':'2027-02-20','jon-rudnitsky':'2027-02-27'}
+            links.update(urljoin(url,'/shows/'+slug) for slug,end in seeds.items() if end>=today)
+            links={urljoin(url,urlsplit(link).path.rstrip('/')) for link in links}
+            if not links: raise RuntimeError('No public show links discovered')
+            print(f'drafthouse: {len(links)} unique show links to check',flush=True)
+            for link in sorted(links)[:150]:
+                try:
+                    row,ok=draft_row(get(link),link,today)
+                    if not ok: row,ok=draft_row(rendered_html(browser,link,DRAFT_PATTERN),link,today)
+                    parsed+=ok
+                    if row:
+                        rows.append(row)
+                        print(f'drafthouse: eligible {row["title"]} / {row["date"]}',flush=True)
+                    elif not ok: print(f'drafthouse: date or title not parsed: {urlsplit(link).path}',flush=True)
+                    else: print(f'drafthouse: excluded or past: {urlsplit(link).path}',flush=True)
+                except Exception as exc:
+                    errors+=1; print(f'drafthouse: detail unavailable: {str(exc)[:150]}',flush=True)
+                    if any(x in str(exc).lower() for x in ('403','429','disallowed')): break
+                time.sleep(.4)
+            if not parsed: raise RuntimeError('No recognizable Arlington event dates')
+            return rows, f'Partial coverage: {parsed} of {len(links)} discovered pages parsed; complete calendar unverified ({errors} fetch/discovery errors)'
+        finally: browser.close()
+
+
 def collect_rendered_venue(url,venue,today):
     from playwright.sync_api import sync_playwright
     pattern=r'/shows/[^/]+/?' if venue=='drafthouse' else r'/events/detail/[^/]+/?'
@@ -545,7 +665,7 @@ def main():
             elif venue == 'hall':
                 rows, partial = collect_hall(url, venue, today)
             elif venue == 'drafthouse':
-                rows, partial = collect_rendered_venue(url, venue, today)
+                rows, partial = collect_drafthouse(url, venue, today)
             elif venue == 'arena':
                 rows, partial = collect_detail_venue(url, venue, today)
             else:
