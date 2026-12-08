@@ -316,6 +316,9 @@ def hall_calendar_cards(html, url):
             if len(paths) > 1:
                 break
             text = re.sub(r'\s+', ' ', parent.get_text(' ', strip=True))
+            # The live Hall DOM splits punctuation into separate elements:
+            # e.g. 'December 13 , 2026'. Normalize before parsing.
+            text = re.sub(r'\s+,', ',', text)
             dates = dates_in(text)
             if dates:
                 key = urlsplit(link).path.rstrip('/')
@@ -355,6 +358,8 @@ def collect_hall(url, venue, today):
             cards=hall_calendar_cards(html,url)
             links=event_links(BeautifulSoup(html,'html.parser'),url,pattern)
             print(f'hall: {len(cards)} dated calendar cards, {len(links)} detail links',flush=True)
+            for key, (title, dates, _) in list(cards.items())[:3]:
+                print(f'hall: parsed card {title} / {dates}', flush=True)
             if not cards:
                 # Print short text from a few cards to diagnose layout differences.
                 soup=BeautifulSoup(html,'html.parser')
