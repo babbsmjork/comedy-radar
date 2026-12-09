@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T23:31:34.731114+00:00",
+  "updated_at": "2026-12-09T12:51:23.577520+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-08T23:31:34.731114+00:00",
+      "last_success": "2026-12-09T12:51:23.577520+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-08T23:31:34.731114+00:00",
+      "last_success": "2026-12-09T12:51:23.577520+00:00",
       "count": 75
     },
     "improv": {
-      "last_success": "2026-12-08T23:31:34.731114+00:00",
+      "last_success": "2026-12-09T12:51:23.577520+00:00",
       "count": 57
     },
     "port": {
-      "last_success": "2026-12-08T23:31:34.731114+00:00",
+      "last_success": "2026-12-09T12:51:23.577520+00:00",
       "count": 11
     },
     "drafthouse": {
-      "error": "Partial coverage: 28 of 28 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
-      "count": 22
+      "error": "Partial coverage: 24 of 28 discovered pages parsed; complete calendar unverified (4 fetch/discovery errors)",
+      "count": 18
     },
     "hall": {
       "error": "Partial coverage: 44 dated cards, 38 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
