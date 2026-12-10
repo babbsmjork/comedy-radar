@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-09T12:51:23.577520+00:00",
+  "updated_at": "2026-12-10T12:50:24.625874+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-09T12:51:23.577520+00:00",
+      "last_success": "2026-12-10T12:50:24.625874+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-09T12:51:23.577520+00:00",
-      "count": 75
+      "last_success": "2026-12-10T12:50:24.625874+00:00",
+      "count": 74
     },
     "improv": {
-      "last_success": "2026-12-09T12:51:23.577520+00:00",
-      "count": 57
+      "last_success": "2026-12-10T12:50:24.625874+00:00",
+      "count": 58
     },
     "port": {
-      "last_success": "2026-12-09T12:51:23.577520+00:00",
+      "last_success": "2026-12-10T12:50:24.625874+00:00",
       "count": 11
     },
     "drafthouse": {
-      "error": "Partial coverage: 24 of 28 discovered pages parsed; complete calendar unverified (4 fetch/discovery errors)",
-      "count": 18
+      "error": "Partial coverage: 28 of 28 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
+      "count": 22
     },
     "hall": {
-      "error": "Partial coverage: 44 dated cards, 38 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
+      "error": "Partial coverage: 45 dated cards, 39 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
       "count": 6
     },
     "arena": {
@@ -31,17 +31,6 @@
     }
   },
   "events": [
-    {
-      "venue": "loft",
-      "title": "Benny Feldman",
-      "performer": "Benny Feldman",
-      "date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "url": "https://www.dccomedyloft.com/events/144893",
-      "showtimes": [],
-      "id": "loft:/events/144893",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
     {
       "venue": "loft",
       "title": "Anthony Fuentes",
@@ -603,6 +592,17 @@
       "showtimes": [],
       "id": "improv:/events/147120",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Five Minutes to Funny",
+      "performer": "Five Minutes to Funny",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "url": "https://dcimprov-com.seatengine.com/events/148952",
+      "showtimes": [],
+      "id": "improv:/events/148952",
+      "first_seen": "2026-12-10T12:50:24.625874+00:00"
     },
     {
       "venue": "loft",
