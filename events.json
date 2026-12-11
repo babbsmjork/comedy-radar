@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T12:50:24.625874+00:00",
+  "updated_at": "2026-12-11T12:42:51.375009+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-10T12:50:24.625874+00:00",
+      "last_success": "2026-12-11T12:42:51.375009+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-10T12:50:24.625874+00:00",
+      "last_success": "2026-12-11T12:42:51.375009+00:00",
       "count": 74
     },
     "improv": {
-      "last_success": "2026-12-10T12:50:24.625874+00:00",
-      "count": 58
+      "last_success": "2026-12-11T12:42:51.375009+00:00",
+      "count": 57
     },
     "port": {
-      "last_success": "2026-12-10T12:50:24.625874+00:00",
-      "count": 11
+      "last_success": "2026-12-11T12:42:51.375009+00:00",
+      "count": 10
     },
     "drafthouse": {
-      "error": "Partial coverage: 28 of 28 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
-      "count": 22
+      "error": "Partial coverage: 30 of 30 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
+      "count": 24
     },
     "hall": {
       "error": "Partial coverage: 45 dated cards, 39 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
@@ -35,56 +35,12 @@
       "venue": "loft",
       "title": "Anthony Fuentes",
       "performer": "Anthony Fuentes",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "end_date": "2026-12-12",
       "url": "https://www.dccomedyloft.com/events/146705",
       "showtimes": [],
       "id": "loft:/events/146705",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "magoobys",
-      "title": "Damon Wayans",
-      "performer": "Damon Wayans",
-      "date": "2026-12-10",
-      "end_date": "2026-12-13",
-      "url": "https://www.magoobysjokehouse.com/events/139301",
-      "showtimes": [],
-      "id": "magoobys:/events/139301",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "improv",
-      "title": "Festival of Laughs: Eitan Levine",
-      "performer": "Festival of Laughs: Eitan Levine",
-      "date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "url": "https://dcimprov-com.seatengine.com/events/139221",
-      "showtimes": [],
-      "id": "improv:/events/139221",
-      "first_seen": "2026-12-08T03:22:26.751146+00:00"
-    },
-    {
-      "venue": "port",
-      "title": "Matt Pennington",
-      "performer": "Matt Pennington",
-      "date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "url": "https://wl.seetickets.us/event/matt-pennington/706533?afflky=ThePortComedyClub",
-      "showtimes": [
-        "Thu Dec 10, 8:00 PM"
-      ],
-      "performances": [
-        {
-          "start_local": "2026-12-10T20:00",
-          "date": "2026-12-10",
-          "time": "8:00 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-11-0100-matt-pennington",
-          "ticket_url": "https://wl.seetickets.us/event/matt-pennington/706533?afflky=ThePortComedyClub"
-        }
-      ],
-      "id": "port:matt pennington:2026-12-10",
-      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "drafthouse",
@@ -96,6 +52,17 @@
       "showtimes": [],
       "id": "drafthouse:/shows/carmen-lynch",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "Damon Wayans",
+      "performer": "Damon Wayans",
+      "date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "url": "https://www.magoobysjokehouse.com/events/139301",
+      "showtimes": [],
+      "id": "magoobys:/events/139301",
+      "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
       "venue": "improv",
@@ -174,17 +141,6 @@
       "url": "https://www.dccomedyloft.com/events/136269",
       "showtimes": [],
       "id": "loft:/events/136269",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "loft",
-      "title": "Nema Katt",
-      "performer": "Nema Katt",
-      "date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "url": "https://www.dccomedyloft.com/events/143212",
-      "showtimes": [],
-      "id": "loft:/events/143212",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1132,17 +1088,6 @@
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
-      "venue": "magoobys",
-      "title": "Zainab Johnson",
-      "performer": "Zainab Johnson",
-      "date": "2027-02-11",
-      "end_date": "2027-02-13",
-      "url": "https://www.magoobysjokehouse.com/events/140915",
-      "showtimes": [],
-      "id": "magoobys:/events/140915",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
       "venue": "loft",
       "title": "Chanel Ali",
       "performer": "Chanel Ali",
@@ -1196,17 +1141,6 @@
       "showtimes": [],
       "id": "improv:/events/147331",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
-    },
-    {
-      "venue": "loft",
-      "title": "Ricky Velez",
-      "performer": "Ricky Velez",
-      "date": "2027-02-18",
-      "end_date": "2027-02-20",
-      "url": "https://www.dccomedyloft.com/events/144308",
-      "showtimes": [],
-      "id": "loft:/events/144308",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
       "venue": "drafthouse",
@@ -2219,6 +2153,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "drafthouse",
+      "title": "JAMES AUSTIN JOHNSON",
+      "performer": "JAMES AUSTIN JOHNSON",
+      "date": "2027-04-23",
+      "end_date": "2027-04-25",
+      "url": "https://arlingtondrafthouse.com/shows/james-austin-johnson",
+      "showtimes": [],
+      "id": "drafthouse:/shows/james-austin-johnson",
+      "first_seen": "2026-12-11T12:42:51.375009+00:00"
+    },
+    {
       "venue": "hall",
       "title": "Killers of Kill Tony",
       "performer": "Killers of Kill Tony",
@@ -2283,6 +2228,17 @@
       "showtimes": [],
       "id": "drafthouse:/shows/chaunt-wayans-presents-apparently-im-grown-comedy-tour",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Eric D’Alessandro",
+      "performer": "Eric D’Alessandro",
+      "date": "2027-04-30",
+      "end_date": "2027-05-01",
+      "url": "https://www.dccomedyloft.com/events/149142",
+      "showtimes": [],
+      "id": "loft:/events/149142",
+      "first_seen": "2026-12-11T12:42:51.375009+00:00"
     },
     {
       "venue": "hall",
@@ -2739,6 +2695,17 @@
     },
     {
       "venue": "loft",
+      "title": "Tom Green",
+      "performer": "Tom Green",
+      "date": "2027-09-10",
+      "end_date": "2027-09-11",
+      "url": "https://www.dccomedyloft.com/events/149143",
+      "showtimes": [],
+      "id": "loft:/events/149143",
+      "first_seen": "2026-12-11T12:42:51.375009+00:00"
+    },
+    {
+      "venue": "loft",
       "title": "Denny Love",
       "performer": "Denny Love",
       "date": "2027-09-24",
@@ -2758,6 +2725,28 @@
       "showtimes": [],
       "id": "drafthouse:/shows/keon-polee",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
+    },
+    {
+      "venue": "drafthouse",
+      "title": "Cactus Tate",
+      "performer": "Cactus Tate",
+      "date": "2027-10-15",
+      "end_date": "2027-10-17",
+      "url": "https://arlingtondrafthouse.com/shows/cactus-tate",
+      "showtimes": [],
+      "id": "drafthouse:/shows/cactus-tate",
+      "first_seen": "2026-12-11T12:42:51.375009+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "Zainab Johnson",
+      "performer": "Zainab Johnson",
+      "date": "2027-10-21",
+      "end_date": "2027-10-23",
+      "url": "https://www.magoobysjokehouse.com/events/140915",
+      "showtimes": [],
+      "id": "magoobys:/events/140915",
+      "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
       "venue": "loft",
