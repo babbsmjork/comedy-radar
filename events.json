@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T12:42:51.375009+00:00",
+  "updated_at": "2026-12-12T12:22:36.978186+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-11T12:42:51.375009+00:00",
+      "last_success": "2026-12-12T12:22:36.978186+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-11T12:42:51.375009+00:00",
+      "last_success": "2026-12-12T12:22:36.978186+00:00",
       "count": 74
     },
     "improv": {
-      "last_success": "2026-12-11T12:42:51.375009+00:00",
-      "count": 57
+      "last_success": "2026-12-12T12:22:36.978186+00:00",
+      "count": 58
     },
     "port": {
-      "last_success": "2026-12-11T12:42:51.375009+00:00",
+      "last_success": "2026-12-12T12:22:36.978186+00:00",
       "count": 10
     },
     "drafthouse": {
@@ -35,7 +35,7 @@
       "venue": "loft",
       "title": "Anthony Fuentes",
       "performer": "Anthony Fuentes",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end_date": "2026-12-12",
       "url": "https://www.dccomedyloft.com/events/146705",
       "showtimes": [],
@@ -46,7 +46,7 @@
       "venue": "drafthouse",
       "title": "Carmen Lynch",
       "performer": "Carmen Lynch",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end_date": "2026-12-13",
       "url": "https://arlingtondrafthouse.com/shows/carmen-lynch",
       "showtimes": [],
@@ -57,7 +57,7 @@
       "venue": "magoobys",
       "title": "Damon Wayans",
       "performer": "Damon Wayans",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end_date": "2026-12-13",
       "url": "https://www.magoobysjokehouse.com/events/139301",
       "showtimes": [],
@@ -68,7 +68,7 @@
       "venue": "improv",
       "title": "Emily Catalano",
       "performer": "Emily Catalano",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end_date": "2026-12-13",
       "url": "https://dcimprov-com.seatengine.com/events/124019",
       "showtimes": [],
@@ -79,30 +79,14 @@
       "venue": "port",
       "title": "Gabby Bryan",
       "performer": "Gabby Bryan",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "end_date": "2026-12-12",
-      "url": "https://wl.seetickets.us/event/Gabby-Bryan/675086?afflky=ThePortComedyClub",
+      "url": "https://wl.seetickets.us/event/Gabby-Bryan/675087?afflky=ThePortComedyClub",
       "showtimes": [
-        "Fri Dec 11, 7:30 PM",
-        "Fri Dec 11, 9:45 PM",
         "Sat Dec 12, 7:00 PM",
         "Sat Dec 12, 9:30 PM"
       ],
       "performances": [
-        {
-          "start_local": "2026-12-11T19:30",
-          "date": "2026-12-11",
-          "time": "7:30 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-12-0030-gabby-bryan",
-          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675086?afflky=ThePortComedyClub"
-        },
-        {
-          "start_local": "2026-12-11T21:45",
-          "date": "2026-12-11",
-          "time": "9:45 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-12-0245-gabby-bryan",
-          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675085?afflky=ThePortComedyClub"
-        },
         {
           "start_local": "2026-12-12T19:00",
           "date": "2026-12-12",
@@ -120,17 +104,6 @@
       ],
       "id": "port:gabby bryan:2026-12-11",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
-    },
-    {
-      "venue": "magoobys",
-      "title": "Splou",
-      "performer": "Splou",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "url": "https://www.magoobysjokehouse.com/events/146982",
-      "showtimes": [],
-      "id": "magoobys:/events/146982",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
       "venue": "loft",
@@ -581,6 +554,17 @@
       "showtimes": [],
       "id": "improv:/events/146090",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Michael Yo",
+      "performer": "Michael Yo",
+      "date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "url": "https://dcimprov-com.seatengine.com/events/149206",
+      "showtimes": [],
+      "id": "improv:/events/149206",
+      "first_seen": "2026-12-12T12:22:36.978186+00:00"
     },
     {
       "venue": "loft",
@@ -2351,6 +2335,17 @@
       "showtimes": [],
       "id": "improv:/events/144743",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "Latrez Anderson",
+      "performer": "Latrez Anderson",
+      "date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "url": "https://www.magoobysjokehouse.com/events/149242",
+      "showtimes": [],
+      "id": "magoobys:/events/149242",
+      "first_seen": "2026-12-12T12:22:36.978186+00:00"
     },
     {
       "venue": "improv",
