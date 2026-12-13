@@ -1,47 +1,36 @@
 {
-  "updated_at": "2026-12-12T12:22:36.978186+00:00",
+  "updated_at": "2026-12-13T12:18:57.286487+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-12T12:22:36.978186+00:00",
+      "last_success": "2026-12-13T12:18:57.286487+00:00",
       "count": 45
     },
     "loft": {
-      "last_success": "2026-12-12T12:22:36.978186+00:00",
-      "count": 74
+      "last_success": "2026-12-13T12:18:57.286487+00:00",
+      "count": 73
     },
     "improv": {
-      "last_success": "2026-12-12T12:22:36.978186+00:00",
+      "last_success": "2026-12-13T12:18:57.286487+00:00",
       "count": 58
     },
     "port": {
-      "last_success": "2026-12-12T12:22:36.978186+00:00",
-      "count": 10
+      "last_success": "2026-12-13T12:18:57.286487+00:00",
+      "count": 14
     },
     "drafthouse": {
-      "error": "Partial coverage: 30 of 30 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
-      "count": 24
+      "error": "Partial coverage: 29 of 29 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
+      "count": 23
     },
     "hall": {
       "error": "Partial coverage: 45 dated cards, 39 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
       "count": 6
     },
     "arena": {
-      "error": "Partial coverage: 16 of 17 detail links parsed; full schedule not verified (0 fetch errors)",
+      "error": "Partial coverage: 15 of 16 detail links parsed; full schedule not verified (0 fetch errors)",
       "count": 1
     }
   },
   "events": [
-    {
-      "venue": "loft",
-      "title": "Anthony Fuentes",
-      "performer": "Anthony Fuentes",
-      "date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "url": "https://www.dccomedyloft.com/events/146705",
-      "showtimes": [],
-      "id": "loft:/events/146705",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
     {
       "venue": "drafthouse",
       "title": "Carmen Lynch",
@@ -57,7 +46,7 @@
       "venue": "magoobys",
       "title": "Damon Wayans",
       "performer": "Damon Wayans",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end_date": "2026-12-13",
       "url": "https://www.magoobysjokehouse.com/events/139301",
       "showtimes": [],
@@ -68,42 +57,12 @@
       "venue": "improv",
       "title": "Emily Catalano",
       "performer": "Emily Catalano",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "end_date": "2026-12-13",
       "url": "https://dcimprov-com.seatengine.com/events/124019",
       "showtimes": [],
       "id": "improv:/events/124019",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
-    },
-    {
-      "venue": "port",
-      "title": "Gabby Bryan",
-      "performer": "Gabby Bryan",
-      "date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "url": "https://wl.seetickets.us/event/Gabby-Bryan/675087?afflky=ThePortComedyClub",
-      "showtimes": [
-        "Sat Dec 12, 7:00 PM",
-        "Sat Dec 12, 9:30 PM"
-      ],
-      "performances": [
-        {
-          "start_local": "2026-12-12T19:00",
-          "date": "2026-12-12",
-          "time": "7:00 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-13-0000-gabby-bryan",
-          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675087?afflky=ThePortComedyClub"
-        },
-        {
-          "start_local": "2026-12-12T21:30",
-          "date": "2026-12-12",
-          "time": "9:30 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-13-0230-gabby-bryan",
-          "ticket_url": "https://wl.seetickets.us/event/Gabby-Bryan/675088?afflky=ThePortComedyClub"
-        }
-      ],
-      "id": "port:gabby bryan:2026-12-11",
-      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "loft",
@@ -501,6 +460,52 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "port",
+      "title": "Keegan Tindall",
+      "performer": "Keegan Tindall",
+      "date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "url": "https://wl.seetickets.us/event/keegan-tindall/714393?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Jan 8, 7:30 PM",
+        "Fri Jan 8, 9:45 PM",
+        "Sat Jan 9, 7:00 PM",
+        "Sat Jan 9, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-01-08T19:30",
+          "date": "2027-01-08",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-09-0030-keegan-tindall",
+          "ticket_url": "https://wl.seetickets.us/event/keegan-tindall/714393?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-08T21:45",
+          "date": "2027-01-08",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-09-0245-keegan-tindall",
+          "ticket_url": "https://wl.seetickets.us/event/Keegan-Tindall/714394?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-09T19:00",
+          "date": "2027-01-09",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-10-0000-keegan-tindall",
+          "ticket_url": "https://wl.seetickets.us/event/Keegan-Tindall/714395?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-09T21:30",
+          "date": "2027-01-09",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-10-0230-keegan-tindall",
+          "ticket_url": "https://wl.seetickets.us/event/Keegan-Tindall/714396?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:keegan tindall:2027-01-08",
+      "first_seen": "2026-12-13T12:18:57.286487+00:00"
+    },
+    {
       "venue": "drafthouse",
       "title": "Paris Sashay & Friends",
       "performer": "Paris Sashay & Friends",
@@ -775,6 +780,52 @@
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
+      "venue": "port",
+      "title": "Anthony Fuentes",
+      "performer": "Anthony Fuentes",
+      "date": "2027-01-22",
+      "end_date": "2027-01-23",
+      "url": "https://wl.seetickets.us/event/anthony-fuentes/714389?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Jan 22, 7:30 PM",
+        "Fri Jan 22, 9:45 PM",
+        "Sat Jan 23, 7:00 PM",
+        "Sat Jan 23, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-01-22T19:30",
+          "date": "2027-01-22",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/anthony-fuentes/714389?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-22T21:45",
+          "date": "2027-01-22",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Anthony-Fuentes/714390?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-23T19:00",
+          "date": "2027-01-23",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Anthony-Fuentes/714391?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-23T21:30",
+          "date": "2027-01-23",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Anthony-Fuentes/714392?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:anthony fuentes:2027-01-22",
+      "first_seen": "2026-12-13T12:18:57.286487+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Justin Silva",
       "performer": "Justin Silva",
@@ -907,6 +958,52 @@
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
+      "venue": "port",
+      "title": "Chris Higgins",
+      "performer": "Chris Higgins",
+      "date": "2027-01-29",
+      "end_date": "2027-01-30",
+      "url": "https://wl.seetickets.us/event/chris-higgins/714397?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Jan 29, 7:30 PM",
+        "Fri Jan 29, 9:45 PM",
+        "Sat Jan 30, 7:00 PM",
+        "Sat Jan 30, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-01-29T19:30",
+          "date": "2027-01-29",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/chris-higgins/714397?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-29T21:45",
+          "date": "2027-01-29",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Chris-Higgins/714398?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-30T19:00",
+          "date": "2027-01-30",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Chris-Higgins/714399?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-01-30T21:30",
+          "date": "2027-01-30",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Chris-Higgins/714400?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:chris higgins:2027-01-29",
+      "first_seen": "2026-12-13T12:18:57.286487+00:00"
+    },
+    {
       "venue": "drafthouse",
       "title": "Elle Orlando",
       "performer": "Elle Orlando",
@@ -995,6 +1092,52 @@
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
     },
     {
+      "venue": "port",
+      "title": "KING BO",
+      "performer": "KING BO",
+      "date": "2027-02-05",
+      "end_date": "2027-02-06",
+      "url": "https://wl.seetickets.us/event/king-bo/714378?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Feb 5, 7:30 PM",
+        "Fri Feb 5, 9:45 PM",
+        "Sat Feb 6, 7:00 PM",
+        "Sat Feb 6, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-02-05T19:30",
+          "date": "2027-02-05",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/king-bo/714378?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-05T21:45",
+          "date": "2027-02-05",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/KING-BO/714380?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-06T19:00",
+          "date": "2027-02-06",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/KING-BO/714383?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-06T21:30",
+          "date": "2027-02-06",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/KING-BO/714385?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:king bo:2027-02-05",
+      "first_seen": "2026-12-13T12:18:57.286487+00:00"
+    },
+    {
       "venue": "improv",
       "title": "Kevin Iso",
       "performer": "Kevin Iso",
@@ -1070,6 +1213,60 @@
       "showtimes": [],
       "id": "improv:/events/145877",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Learnmore Jonasi",
+      "performer": "Learnmore Jonasi",
+      "date": "2027-02-11",
+      "end_date": "2027-02-13",
+      "url": "https://wl.seetickets.us/event/Learnmore-Jonasi/714372?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Thu Feb 11, 8:00 PM",
+        "Fri Feb 12, 7:30 PM",
+        "Fri Feb 12, 9:45 PM",
+        "Sat Feb 13, 7:00 PM",
+        "Sat Feb 13, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2027-02-11T20:00",
+          "date": "2027-02-11",
+          "time": "8:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Learnmore-Jonasi/714372?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-12T19:30",
+          "date": "2027-02-12",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Learnmore-Jonasi/714374?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-12T21:45",
+          "date": "2027-02-12",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Learnmore-Jonasi/714375?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-13T19:00",
+          "date": "2027-02-13",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Learnmore-Jonasi/714376?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2027-02-13T21:30",
+          "date": "2027-02-13",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore",
+          "ticket_url": "https://wl.seetickets.us/event/Learnmore-Jonasi/714377?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:learnmore jonasi:2027-02-11",
+      "first_seen": "2026-12-13T12:18:57.286487+00:00"
     },
     {
       "venue": "loft",
