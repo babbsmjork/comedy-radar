@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-14T13:00:30.349417+00:00",
+  "updated_at": "2026-12-14T19:33:05.744895+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-14T13:00:30.349417+00:00",
+      "last_success": "2026-12-14T19:33:05.744895+00:00",
       "count": 44
     },
     "loft": {
-      "last_success": "2026-12-14T13:00:30.349417+00:00",
-      "count": 72
+      "last_success": "2026-12-14T19:33:05.744895+00:00",
+      "count": 73
     },
     "improv": {
-      "last_success": "2026-12-14T13:00:30.349417+00:00",
+      "last_success": "2026-12-14T19:33:05.744895+00:00",
       "count": 57
     },
     "port": {
-      "last_success": "2026-12-14T13:00:30.349417+00:00",
+      "last_success": "2026-12-14T19:33:05.744895+00:00",
       "count": 14
     },
     "drafthouse": {
@@ -22,7 +22,7 @@
       "count": 23
     },
     "hall": {
-      "error": "Partial coverage: 44 dated cards, 38 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
+      "error": "Partial coverage: 45 dated cards, 39 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
       "count": 6
     },
     "arena": {
@@ -1046,6 +1046,17 @@
       "showtimes": [],
       "id": "drafthouse:/shows/alaire-thomas",
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Aidan McCluskey",
+      "performer": "Aidan McCluskey",
+      "date": "2027-02-05",
+      "end_date": "2027-02-06",
+      "url": "https://www.dccomedyloft.com/events/149289",
+      "showtimes": [],
+      "id": "loft:/events/149289",
+      "first_seen": "2026-12-14T19:33:05.744895+00:00"
     },
     {
       "venue": "port",
