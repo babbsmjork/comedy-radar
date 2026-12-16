@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15T12:50:04.235993+00:00",
+  "updated_at": "2026-12-16T11:58:05.342074+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-15T12:50:04.235993+00:00",
-      "count": 44
+      "last_success": "2026-12-16T11:58:05.342074+00:00",
+      "count": 46
     },
     "loft": {
-      "last_success": "2026-12-15T12:50:04.235993+00:00",
-      "count": 73
+      "last_success": "2026-12-16T11:58:05.342074+00:00",
+      "count": 75
     },
     "improv": {
-      "last_success": "2026-12-15T12:50:04.235993+00:00",
+      "last_success": "2026-12-16T11:58:05.342074+00:00",
       "count": 57
     },
     "port": {
-      "last_success": "2026-12-15T12:50:04.235993+00:00",
+      "last_success": "2026-12-16T11:58:05.342074+00:00",
       "count": 14
     },
     "drafthouse": {
@@ -22,7 +22,7 @@
       "count": 23
     },
     "hall": {
-      "error": "Partial coverage: 44 dated cards, 38 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
+      "error": "Partial coverage: 42 dated cards, 36 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
       "count": 6
     },
     "arena": {
@@ -546,7 +546,7 @@
           "start_local": "2027-01-14T20:00",
           "date": "2027-01-14",
           "time": "8:00 PM",
-          "source_url": "https://killingtonight.com/baltimore",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-15-0100-rory-scovel",
           "ticket_url": "https://wl.seetickets.us/event/rory-scovel/712058?afflky=ThePortComedyClub"
         },
         {
@@ -1236,6 +1236,17 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "magoobys",
+      "title": "Love, Laughs & Lyrics",
+      "performer": "Love, Laughs & Lyrics",
+      "date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "url": "https://www.magoobysjokehouse.com/events/149538",
+      "showtimes": [],
+      "id": "magoobys:/events/149538",
+      "first_seen": "2026-12-16T11:58:05.342074+00:00"
+    },
+    {
       "venue": "improv",
       "title": "Patricia Peña: Malgusto",
       "performer": "Patricia Peña: Malgusto",
@@ -1333,6 +1344,17 @@
       "showtimes": [],
       "id": "magoobys:/events/148519",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Caitlin Cook",
+      "performer": "Caitlin Cook",
+      "date": "2027-02-24",
+      "end_date": "2027-02-24",
+      "url": "https://www.dccomedyloft.com/events/149485",
+      "showtimes": [],
+      "id": "loft:/events/149485",
+      "first_seen": "2026-12-16T11:58:05.342074+00:00"
     },
     {
       "venue": "magoobys",
@@ -1623,6 +1645,17 @@
       "showtimes": [],
       "id": "improv:/events/147929",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Mike Rice",
+      "performer": "Mike Rice",
+      "date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "url": "https://www.dccomedyloft.com/events/149477",
+      "showtimes": [],
+      "id": "loft:/events/149477",
+      "first_seen": "2026-12-16T11:58:05.342074+00:00"
     },
     {
       "venue": "improv",
@@ -2840,6 +2873,17 @@
       "showtimes": [],
       "id": "loft:/events/147519",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "Gigi Leflair",
+      "performer": "Gigi Leflair",
+      "date": "2027-08-08",
+      "end_date": "2027-08-08",
+      "url": "https://www.magoobysjokehouse.com/events/149545",
+      "showtimes": [],
+      "id": "magoobys:/events/149545",
+      "first_seen": "2026-12-16T11:58:05.342074+00:00"
     },
     {
       "venue": "loft",
