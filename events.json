@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-16T11:58:05.342074+00:00",
+  "updated_at": "2026-12-17T11:53:45.906517+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-16T11:58:05.342074+00:00",
+      "last_success": "2026-12-17T11:53:45.906517+00:00",
       "count": 46
     },
     "loft": {
-      "last_success": "2026-12-16T11:58:05.342074+00:00",
-      "count": 75
+      "last_success": "2026-12-17T11:53:45.906517+00:00",
+      "count": 74
     },
     "improv": {
-      "last_success": "2026-12-16T11:58:05.342074+00:00",
-      "count": 57
+      "last_success": "2026-12-17T11:53:45.906517+00:00",
+      "count": 58
     },
     "port": {
-      "last_success": "2026-12-16T11:58:05.342074+00:00",
+      "last_success": "2026-12-17T11:53:45.906517+00:00",
       "count": 14
     },
     "drafthouse": {
-      "error": "Partial coverage: 30 of 30 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
-      "count": 23
+      "error": "Partial coverage: 32 of 32 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
+      "count": 24
     },
     "hall": {
-      "error": "Partial coverage: 42 dated cards, 36 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
-      "count": 6
+      "error": "Partial coverage: 43 dated cards, 37 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
+      "count": 7
     },
     "arena": {
       "error": "Partial coverage: 15 of 16 detail links parsed; full schedule not verified (0 fetch errors)",
@@ -31,28 +31,6 @@
     }
   },
   "events": [
-    {
-      "venue": "loft",
-      "title": "Dominick Pupa",
-      "performer": "Dominick Pupa",
-      "date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "url": "https://www.dccomedyloft.com/events/145739",
-      "showtimes": [],
-      "id": "loft:/events/145739",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "loft",
-      "title": "Graeson McGaha",
-      "performer": "Graeson McGaha",
-      "date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "url": "https://www.dccomedyloft.com/events/141901",
-      "showtimes": [],
-      "id": "loft:/events/141901",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
     {
       "venue": "improv",
       "title": "Darren Fleet",
@@ -62,6 +40,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/141034",
       "showtimes": [],
       "id": "improv:/events/141034",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/93920/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -73,6 +52,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/141135",
       "showtimes": [],
       "id": "improv:/events/141135",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/49066/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -84,6 +64,7 @@
       "url": "https://www.magoobysjokehouse.com/events/141153",
       "showtimes": [],
       "id": "magoobys:/events/141153",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/94023/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -95,6 +76,7 @@
       "url": "https://www.dccomedyloft.com/events/139999",
       "showtimes": [],
       "id": "loft:/events/139999",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/93268/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -160,6 +142,7 @@
       "url": "https://www.dccomedyloft.com/events/135730",
       "showtimes": [],
       "id": "loft:/events/135730",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/90564/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -171,6 +154,7 @@
       "url": "https://www.dccomedyloft.com/events/134183",
       "showtimes": [],
       "id": "loft:/events/134183",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/69194/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -182,6 +166,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/143722",
       "showtimes": [],
       "id": "improv:/events/143722",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95626/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -193,6 +178,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/140593",
       "showtimes": [],
       "id": "improv:/events/140593",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/93650/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -204,6 +190,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145191",
       "showtimes": [],
       "id": "improv:/events/145191",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96620/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -215,6 +202,7 @@
       "url": "https://www.magoobysjokehouse.com/events/144353",
       "showtimes": [],
       "id": "magoobys:/events/144353",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96113/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -226,6 +214,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145329",
       "showtimes": [],
       "id": "improv:/events/145329",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/80359/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -248,6 +237,7 @@
       "url": "https://www.magoobysjokehouse.com/events/130219",
       "showtimes": [],
       "id": "magoobys:/events/130219",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/58374/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -270,6 +260,7 @@
       "url": "https://www.magoobysjokehouse.com/events/145436",
       "showtimes": [],
       "id": "magoobys:/events/145436",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/55978/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -281,6 +272,7 @@
       "url": "https://www.dccomedyloft.com/events/135243",
       "showtimes": [],
       "id": "loft:/events/135243",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96642/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -292,6 +284,7 @@
       "url": "https://www.magoobysjokehouse.com/events/147047",
       "showtimes": [],
       "id": "magoobys:/events/147047",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97712/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -303,6 +296,7 @@
       "url": "https://www.dccomedyloft.com/events/146924",
       "showtimes": [],
       "id": "loft:/events/146924",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/76571/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -314,6 +308,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/142421",
       "showtimes": [],
       "id": "improv:/events/142421",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/81104/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -325,6 +320,7 @@
       "url": "https://www.dccomedyloft.com/events/145484",
       "showtimes": [],
       "id": "loft:/events/145484",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96760/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -336,6 +332,7 @@
       "url": "https://www.magoobysjokehouse.com/events/143385",
       "showtimes": [],
       "id": "magoobys:/events/143385",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95381/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -347,6 +344,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/143741",
       "showtimes": [],
       "id": "improv:/events/143741",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95641/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -358,6 +356,7 @@
       "url": "https://www.dccomedyloft.com/events/135733",
       "showtimes": [],
       "id": "loft:/events/135733",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/86507/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -369,6 +368,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146089",
       "showtimes": [],
       "id": "improv:/events/146089",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/87469/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -380,6 +380,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/143574",
       "showtimes": [],
       "id": "improv:/events/143574",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95515/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -391,6 +392,7 @@
       "url": "https://www.magoobysjokehouse.com/events/138844",
       "showtimes": [],
       "id": "magoobys:/events/138844",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/92503/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -402,6 +404,7 @@
       "url": "https://www.dccomedyloft.com/events/140374",
       "showtimes": [],
       "id": "loft:/events/140374",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/93487/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -448,6 +451,7 @@
         }
       ],
       "id": "port:keegan tindall:2027-01-08",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiYjc5NDljYjMtYTg3ZS00OTNiLTkxNGQtZjNlY2E2ODMyYWM2IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-13T12:18:57.286487+00:00"
     },
     {
@@ -459,6 +463,7 @@
       "url": "https://arlingtondrafthouse.com/shows/paris-sashay-friends",
       "showtimes": [],
       "id": "drafthouse:/shows/paris-sashay-friends",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventcbee3949-9df9-4752-9b34-cfb5deeeddd9.webp",
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
     },
     {
@@ -481,6 +486,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/148952",
       "showtimes": [],
       "id": "improv:/events/148952",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/68999/full/data",
       "first_seen": "2026-12-10T12:50:24.625874+00:00"
     },
     {
@@ -492,6 +498,7 @@
       "url": "https://www.dccomedyloft.com/events/144296",
       "showtimes": [],
       "id": "loft:/events/144296",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/82675/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -514,6 +521,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/149206",
       "showtimes": [],
       "id": "improv:/events/149206",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/79283/full/data",
       "first_seen": "2026-12-12T12:22:36.978186+00:00"
     },
     {
@@ -525,6 +533,7 @@
       "url": "https://www.dccomedyloft.com/events/140427",
       "showtimes": [],
       "id": "loft:/events/140427",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/93505/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -553,14 +562,14 @@
           "start_local": "2027-01-15T19:30",
           "date": "2027-01-15",
           "time": "7:30 PM",
-          "source_url": "https://killingtonight.com/baltimore",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-16-0030-rory-scovel",
           "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712059?afflky=ThePortComedyClub"
         },
         {
           "start_local": "2027-01-15T21:45",
           "date": "2027-01-15",
           "time": "9:45 PM",
-          "source_url": "https://killingtonight.com/baltimore",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-16-0245-rory-scovel",
           "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712061?afflky=ThePortComedyClub"
         },
         {
@@ -590,6 +599,7 @@
       "url": "https://arlingtondrafthouse.com/shows/steven-rogers",
       "showtimes": [],
       "id": "drafthouse:/shows/steven-rogers",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event487588d8-0552-40f1-9156-47084053d8af.webp",
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
     },
     {
@@ -601,6 +611,7 @@
       "url": "https://www.magoobysjokehouse.com/events/138296",
       "showtimes": [],
       "id": "magoobys:/events/138296",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/92163/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -623,7 +634,20 @@
       "url": "https://dcimprov-com.seatengine.com/events/144566",
       "showtimes": [],
       "id": "improv:/events/144566",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96164/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "drafthouse",
+      "title": "Desi Alexander",
+      "performer": "Desi Alexander",
+      "date": "2027-01-17",
+      "end_date": "2027-01-18",
+      "url": "https://arlingtondrafthouse.com/shows/desi-alexander",
+      "showtimes": [],
+      "id": "drafthouse:/shows/desi-alexander",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event8ae08ddc-babb-4e5a-bd0e-a050e490c813.webp",
+      "first_seen": "2026-12-17T11:53:45.906517+00:00"
     },
     {
       "venue": "loft",
@@ -634,6 +658,7 @@
       "url": "https://www.dccomedyloft.com/events/147513",
       "showtimes": [],
       "id": "loft:/events/147513",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98041/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -645,6 +670,7 @@
       "url": "https://www.magoobysjokehouse.com/events/146376",
       "showtimes": [],
       "id": "magoobys:/events/146376",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/73315/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -656,6 +682,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146821",
       "showtimes": [],
       "id": "improv:/events/146821",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97587/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -667,6 +694,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145324",
       "showtimes": [],
       "id": "improv:/events/145324",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96623/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -678,6 +706,7 @@
       "url": "https://www.dccomedyloft.com/events/145486",
       "showtimes": [],
       "id": "loft:/events/145486",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96765/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -689,6 +718,7 @@
       "url": "https://www.magoobysjokehouse.com/events/146319",
       "showtimes": [],
       "id": "magoobys:/events/146319",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98785/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -700,6 +730,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/142410",
       "showtimes": [],
       "id": "improv:/events/142410",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/94803/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -711,6 +742,7 @@
       "url": "https://www.dccomedyloft.com/events/137291",
       "showtimes": [],
       "id": "loft:/events/137291",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/91534/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -768,6 +800,7 @@
         }
       ],
       "id": "port:anthony fuentes:2027-01-22",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiOGFiNmIyOTItYjU2Ni00NjM3LTgwODMtZWY2YTJlMmUwYzZjIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-13T12:18:57.286487+00:00"
     },
     {
@@ -779,6 +812,7 @@
       "url": "https://www.dccomedyloft.com/events/134189",
       "showtimes": [],
       "id": "loft:/events/134189",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/89553/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -790,6 +824,7 @@
       "url": "https://www.dccomedyloft.com/events/145600",
       "showtimes": [],
       "id": "loft:/events/145600",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96878/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -801,6 +836,7 @@
       "url": "https://arlingtondrafthouse.com/shows/liz-miele",
       "showtimes": [],
       "id": "drafthouse:/shows/liz-miele",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event7f2a3860-7dc7-4c92-a87e-bfea4717a06d.webp",
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
     },
     {
@@ -812,7 +848,20 @@
       "url": "https://dcimprov-com.seatengine.com/events/141657",
       "showtimes": [],
       "id": "improv:/events/141657",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/68651/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "hall",
+      "title": "Matt McCusker: The Healing Frequency Tour",
+      "performer": "Matt McCusker: The Healing Frequency Tour",
+      "date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "url": "https://www.capitalonehall.com/events/detail/matt-mccusker-the-healing-frequency-tour",
+      "showtimes": [],
+      "id": "hall:/events/detail/matt-mccusker-the-healing-frequency-tour",
+      "image_url": "https://www.capitalonehall.com/assets/img/MattMcCusker2027_1440x780-2cedfe03fa.jpg",
+      "first_seen": "2026-12-17T11:53:45.906517+00:00"
     },
     {
       "venue": "magoobys",
@@ -823,6 +872,7 @@
       "url": "https://www.magoobysjokehouse.com/events/141401",
       "showtimes": [],
       "id": "magoobys:/events/141401",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/94209/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -834,6 +884,7 @@
       "url": "https://www.dccomedyloft.com/events/144274",
       "showtimes": [],
       "id": "loft:/events/144274",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95984/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -845,6 +896,7 @@
       "url": "https://www.dccomedyloft.com/events/146144",
       "showtimes": [],
       "id": "loft:/events/146144",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97153/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -856,6 +908,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/141665",
       "showtimes": [],
       "id": "improv:/events/141665",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/94247/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -867,6 +920,7 @@
       "url": "https://www.dccomedyloft.com/events/144829",
       "showtimes": [],
       "id": "loft:/events/144829",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96341/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -878,6 +932,7 @@
       "url": "https://www.magoobysjokehouse.com/events/141322",
       "showtimes": [],
       "id": "magoobys:/events/141322",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/70877/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -889,6 +944,7 @@
       "url": "https://www.dccomedyloft.com/events/148676",
       "showtimes": [],
       "id": "loft:/events/148676",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98747/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -900,6 +956,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/148474",
       "showtimes": [],
       "id": "improv:/events/148474",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/49066/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -946,6 +1003,7 @@
         }
       ],
       "id": "port:chris higgins:2027-01-29",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZDI5MTA1MjMtNzliZi00OGRiLTg2MTgtNzYwN2Q3MWVjNzQzIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-13T12:18:57.286487+00:00"
     },
     {
@@ -957,7 +1015,20 @@
       "url": "https://arlingtondrafthouse.com/shows/elle-orlando",
       "showtimes": [],
       "id": "drafthouse:/shows/elle-orlando",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event0a3e61bd-1b6a-4952-a067-370451800ad9.webp",
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Kelly K-Dubbb",
+      "performer": "Kelly K-Dubbb",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "url": "https://www.dccomedyloft.com/events/144387",
+      "showtimes": [],
+      "id": "loft:/events/144387",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96073/full/data",
+      "first_seen": "2026-12-17T11:53:45.906517+00:00"
     },
     {
       "venue": "magoobys",
@@ -968,6 +1039,7 @@
       "url": "https://www.magoobysjokehouse.com/events/143207",
       "showtimes": [],
       "id": "magoobys:/events/143207",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95265/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -979,6 +1051,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146399",
       "showtimes": [],
       "id": "improv:/events/146399",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97386/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -990,6 +1063,7 @@
       "url": "https://www.magoobysjokehouse.com/events/143625",
       "showtimes": [],
       "id": "magoobys:/events/143625",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96340/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1001,6 +1075,7 @@
       "url": "https://www.dccomedyloft.com/events/148386",
       "showtimes": [],
       "id": "loft:/events/148386",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99103/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1012,6 +1087,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145120",
       "showtimes": [],
       "id": "improv:/events/145120",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/45778/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1023,6 +1099,7 @@
       "url": "https://www.dccomedyloft.com/events/145206",
       "showtimes": [],
       "id": "loft:/events/145206",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96569/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1034,6 +1111,7 @@
       "url": "https://arlingtondrafthouse.com/shows/alaire-thomas",
       "showtimes": [],
       "id": "drafthouse:/shows/alaire-thomas",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventcacfd423-7bad-404d-9b54-f10deb705cd0.webp",
       "first_seen": "2026-12-08T03:48:23.573096+00:00"
     },
     {
@@ -1045,6 +1123,7 @@
       "url": "https://www.dccomedyloft.com/events/149289",
       "showtimes": [],
       "id": "loft:/events/149289",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99245/full/data",
       "first_seen": "2026-12-14T19:33:05.744895+00:00"
     },
     {
@@ -1091,6 +1170,7 @@
         }
       ],
       "id": "port:king bo:2027-02-05",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZGZiMTI5YWUtM2E5ZS00MDU3LWI5ZGItNzNiZjUxMjFjZTQ1IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-13T12:18:57.286487+00:00"
     },
     {
@@ -1102,6 +1182,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146004",
       "showtimes": [],
       "id": "improv:/events/146004",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97199/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1113,6 +1194,7 @@
       "url": "https://www.capitalonehall.com/events/detail/garyowen-no-hard-feelings-tour",
       "showtimes": [],
       "id": "hall:/events/detail/garyowen-no-hard-feelings-tour",
+      "image_url": "https://www.capitalonehall.com/assets/img/IC_GaryOwen_0206_Tysons_1440x780-94e068101f.jpg",
       "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
@@ -1124,6 +1206,7 @@
       "url": "https://www.dccomedyloft.com/events/147821",
       "showtimes": [],
       "id": "loft:/events/147821",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/83183/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1135,6 +1218,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145409",
       "showtimes": [],
       "id": "improv:/events/145409",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96752/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1146,6 +1230,7 @@
       "url": "https://www.magoobysjokehouse.com/events/147556",
       "showtimes": [],
       "id": "magoobys:/events/147556",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98093/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1157,6 +1242,7 @@
       "url": "https://www.dccomedyloft.com/events/137865",
       "showtimes": [],
       "id": "loft:/events/137865",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/91873/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1168,6 +1254,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145877",
       "showtimes": [],
       "id": "improv:/events/145877",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/55608/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1222,6 +1309,7 @@
         }
       ],
       "id": "port:learnmore jonasi:2027-02-11",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMTIwNDIyYWEtMjBhYy00NjkxLTk2NjYtZDA5ZDg5YmNiZGQxIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-13T12:18:57.286487+00:00"
     },
     {
@@ -1233,6 +1321,7 @@
       "url": "https://www.dccomedyloft.com/events/145596",
       "showtimes": [],
       "id": "loft:/events/145596",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96860/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1244,6 +1333,7 @@
       "url": "https://www.magoobysjokehouse.com/events/149538",
       "showtimes": [],
       "id": "magoobys:/events/149538",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99363/full/data",
       "first_seen": "2026-12-16T11:58:05.342074+00:00"
     },
     {
@@ -1255,6 +1345,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/147185",
       "showtimes": [],
       "id": "improv:/events/147185",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97866/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1266,6 +1357,7 @@
       "url": "https://www.dccomedyloft.com/events/145312",
       "showtimes": [],
       "id": "loft:/events/145312",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96657/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1277,6 +1369,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/143858",
       "showtimes": [],
       "id": "improv:/events/143858",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/50380/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1288,6 +1381,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/147331",
       "showtimes": [],
       "id": "improv:/events/147331",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97932/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1299,6 +1393,7 @@
       "url": "https://arlingtondrafthouse.com/shows/chris-porter",
       "showtimes": [],
       "id": "drafthouse:/shows/chris-porter",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event6ed1ad1a-d051-4bb0-8e19-8d4305b37e87.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -1310,6 +1405,7 @@
       "url": "https://www.magoobysjokehouse.com/events/137122",
       "showtimes": [],
       "id": "magoobys:/events/137122",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/64913/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1321,6 +1417,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/144617",
       "showtimes": [],
       "id": "improv:/events/144617",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96211/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1332,6 +1429,7 @@
       "url": "https://www.capitalonehall.com/events/detail/ari-matti-here-to-stay-tour",
       "showtimes": [],
       "id": "hall:/events/detail/ari-matti-here-to-stay-tour",
+      "image_url": "https://www.capitalonehall.com/assets/img/AriMatti-1440x780-f9f4ef4d79.jpg",
       "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
@@ -1343,6 +1441,7 @@
       "url": "https://www.magoobysjokehouse.com/events/148519",
       "showtimes": [],
       "id": "magoobys:/events/148519",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/83762/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1354,6 +1453,7 @@
       "url": "https://www.dccomedyloft.com/events/149485",
       "showtimes": [],
       "id": "loft:/events/149485",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99315/full/data",
       "first_seen": "2026-12-16T11:58:05.342074+00:00"
     },
     {
@@ -1368,6 +1468,18 @@
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
+      "venue": "improv",
+      "title": "The Washington Roast",
+      "performer": "The Washington Roast",
+      "date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "url": "https://dcimprov-com.seatengine.com/events/149571",
+      "showtimes": [],
+      "id": "improv:/events/149571",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/80359/full/data",
+      "first_seen": "2026-12-17T11:53:45.906517+00:00"
+    },
+    {
       "venue": "magoobys",
       "title": "Duncan Trussell",
       "performer": "Duncan Trussell",
@@ -1376,6 +1488,7 @@
       "url": "https://www.magoobysjokehouse.com/events/147553",
       "showtimes": [],
       "id": "magoobys:/events/147553",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98091/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1387,6 +1500,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/142966",
       "showtimes": [],
       "id": "improv:/events/142966",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/88042/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1398,6 +1512,7 @@
       "url": "https://www.dccomedyloft.com/events/144828",
       "showtimes": [],
       "id": "loft:/events/144828",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96339/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1409,6 +1524,7 @@
       "url": "https://arlingtondrafthouse.com/shows/jon-rudnitsky",
       "showtimes": [],
       "id": "drafthouse:/shows/jon-rudnitsky",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event917f31e3-9743-4f95-8ea6-6d72ba36c8cb.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -1455,6 +1571,7 @@
         }
       ],
       "id": "port:luke abranches:2027-02-26",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiNjA4N2MyNTktMDdmOC00ZGI0LTkyOTMtNWM5MWJlNDVmMGFlIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
@@ -1466,6 +1583,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/143606",
       "showtimes": [],
       "id": "improv:/events/143606",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/69751/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1477,6 +1595,7 @@
       "url": "https://www.capitalonearena.com/events/detail/katt-williams-02282027",
       "showtimes": [],
       "id": "arena:/events/detail/katt-williams-02282027",
+      "image_url": "https://www.capitalonearena.com/assets/img/Katt-Williams_2027_Washington-DC_Web_590x380-ebedf7b777.jpg",
       "first_seen": "2026-12-08T03:35:42.575566+00:00"
     },
     {
@@ -1488,6 +1607,7 @@
       "url": "https://arlingtondrafthouse.com/shows/luz-pazos",
       "showtimes": [],
       "id": "drafthouse:/shows/luz-pazos",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event77917d6e-7dd6-498c-957b-2c1d6804f53f.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -1499,6 +1619,7 @@
       "url": "https://www.magoobysjokehouse.com/events/146878",
       "showtimes": [],
       "id": "magoobys:/events/146878",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97625/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1510,6 +1631,7 @@
       "url": "https://www.magoobysjokehouse.com/events/146679",
       "showtimes": [],
       "id": "magoobys:/events/146679",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97512/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1521,6 +1643,7 @@
       "url": "https://www.dccomedyloft.com/events/145567",
       "showtimes": [],
       "id": "loft:/events/145567",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96845/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1532,6 +1655,7 @@
       "url": "https://www.dccomedyloft.com/events/146920",
       "showtimes": [],
       "id": "loft:/events/146920",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97658/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1543,6 +1667,7 @@
       "url": "https://www.dccomedyloft.com/events/145474",
       "showtimes": [],
       "id": "loft:/events/145474",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/54746/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1554,6 +1679,7 @@
       "url": "https://www.dccomedyloft.com/events/144309",
       "showtimes": [],
       "id": "loft:/events/144309",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96014/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1600,6 +1726,7 @@
         }
       ],
       "id": "port:jeremiah watkins:2027-03-05",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiOTc2NTI1ZDctNGE3YS00ZTBhLThiMTItN2FiZjVhY2E1YzkxIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
@@ -1611,6 +1738,7 @@
       "url": "https://arlingtondrafthouse.com/shows/samuel-comroe",
       "showtimes": [],
       "id": "drafthouse:/shows/samuel-comroe",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event4fe35238-b9cd-4bbe-84f4-9f911e574801.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -1622,6 +1750,7 @@
       "url": "https://www.magoobysjokehouse.com/events/132330",
       "showtimes": [],
       "id": "magoobys:/events/132330",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/88447/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1633,6 +1762,7 @@
       "url": "https://www.dccomedyloft.com/events/139723",
       "showtimes": [],
       "id": "loft:/events/139723",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/93095/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1644,6 +1774,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/147929",
       "showtimes": [],
       "id": "improv:/events/147929",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98320/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1655,6 +1786,7 @@
       "url": "https://www.dccomedyloft.com/events/149477",
       "showtimes": [],
       "id": "loft:/events/149477",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99312/full/data",
       "first_seen": "2026-12-16T11:58:05.342074+00:00"
     },
     {
@@ -1666,6 +1798,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146902",
       "showtimes": [],
       "id": "improv:/events/146902",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97637/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1677,6 +1810,7 @@
       "url": "https://www.magoobysjokehouse.com/events/143383",
       "showtimes": [],
       "id": "magoobys:/events/143383",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95379/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1688,6 +1822,7 @@
       "url": "https://www.dccomedyloft.com/events/140428",
       "showtimes": [],
       "id": "loft:/events/140428",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/64721/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1699,6 +1834,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/144164",
       "showtimes": [],
       "id": "improv:/events/144164",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96198/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1710,6 +1846,7 @@
       "url": "https://www.dccomedyloft.com/events/148602",
       "showtimes": [],
       "id": "loft:/events/148602",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98701/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1756,6 +1893,7 @@
         }
       ],
       "id": "port:jourdain fisher:2027-03-12",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZGY3ZDBhOWItNTZlOC00NWI4LWIxZmYtMmI1MWFiYjRhMDNkIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
@@ -1778,6 +1916,7 @@
       "url": "https://arlingtondrafthouse.com/shows/rachel-feinstein",
       "showtimes": [],
       "id": "drafthouse:/shows/rachel-feinstein",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventac6be36f-7c56-4050-a9aa-35411cb3febb.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -1789,6 +1928,7 @@
       "url": "https://www.magoobysjokehouse.com/events/148517",
       "showtimes": [],
       "id": "magoobys:/events/148517",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98635/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1800,6 +1940,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/147014",
       "showtimes": [],
       "id": "improv:/events/147014",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97751/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1811,6 +1952,7 @@
       "url": "https://www.dccomedyloft.com/events/144791",
       "showtimes": [],
       "id": "loft:/events/144791",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/84462/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1822,6 +1964,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145401",
       "showtimes": [],
       "id": "improv:/events/145401",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96696/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1833,6 +1976,7 @@
       "url": "https://www.magoobysjokehouse.com/events/143976",
       "showtimes": [],
       "id": "magoobys:/events/143976",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95775/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1844,6 +1988,7 @@
       "url": "https://arlingtondrafthouse.com/shows/sarah-colonna",
       "showtimes": [],
       "id": "drafthouse:/shows/sarah-colonna",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event025daecc-f05d-4ac2-9cc7-682cb77451bc.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -1855,6 +2000,7 @@
       "url": "https://www.magoobysjokehouse.com/events/146375",
       "showtimes": [],
       "id": "magoobys:/events/146375",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97344/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1866,6 +2012,7 @@
       "url": "https://www.capitalonehall.com/events/detail/charlie-berens-the-lost-and-found-tour",
       "showtimes": [],
       "id": "hall:/events/detail/charlie-berens-the-lost-and-found-tour",
+      "image_url": "https://www.capitalonehall.com/assets/img/Charlie-Berens-1440x780-0e84923010.jpg",
       "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
@@ -1877,6 +2024,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/143733",
       "showtimes": [],
       "id": "improv:/events/143733",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95639/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1888,6 +2036,7 @@
       "url": "https://www.dccomedyloft.com/events/146201",
       "showtimes": [],
       "id": "loft:/events/146201",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97190/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1899,6 +2048,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/144119",
       "showtimes": [],
       "id": "improv:/events/144119",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/78467/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -1910,6 +2060,7 @@
       "url": "https://www.magoobysjokehouse.com/events/145317",
       "showtimes": [],
       "id": "magoobys:/events/145317",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96661/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1921,6 +2072,7 @@
       "url": "https://arlingtondrafthouse.com/shows/adam-ferrara",
       "showtimes": [],
       "id": "drafthouse:/shows/adam-ferrara",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event95f7c54f-73e3-4ad4-b58d-bcd68440d7c3.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -1967,6 +2119,7 @@
         }
       ],
       "id": "port:erica rhodes:2027-03-26",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMTExOWM0NTgtMDNkMy00YWQ3LThmNTYtMmJiM2Y2NDRmYjVjIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
@@ -1978,6 +2131,7 @@
       "url": "https://www.dccomedyloft.com/events/140363",
       "showtimes": [],
       "id": "loft:/events/140363",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/93477/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -1989,6 +2143,7 @@
       "url": "https://www.dccomedyloft.com/events/144936",
       "showtimes": [],
       "id": "loft:/events/144936",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96072/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2000,6 +2155,7 @@
       "url": "https://www.magoobysjokehouse.com/events/136465",
       "showtimes": [],
       "id": "magoobys:/events/136465",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/90978/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2011,6 +2167,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/144120",
       "showtimes": [],
       "id": "improv:/events/144120",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95754/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2022,6 +2179,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145740",
       "showtimes": [],
       "id": "improv:/events/145740",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96852/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2076,6 +2234,7 @@
         }
       ],
       "id": "port:felipe esparza:2027-04-01",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiN2ZiYjQzODAtODA3ZS00NTE0LWExZTYtZTQxYjkwZWExNzg3IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
@@ -2087,6 +2246,7 @@
       "url": "https://www.magoobysjokehouse.com/events/144352",
       "showtimes": [],
       "id": "magoobys:/events/144352",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96777/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2098,6 +2258,7 @@
       "url": "https://www.dccomedyloft.com/events/137863",
       "showtimes": [],
       "id": "loft:/events/137863",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/54966/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2109,6 +2270,7 @@
       "url": "https://arlingtondrafthouse.com/shows/vladimir-caamao",
       "showtimes": [],
       "id": "drafthouse:/shows/vladimir-caamao",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventad35c97e-2e85-4893-8566-68591de22dca.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2120,6 +2282,7 @@
       "url": "https://www.magoobysjokehouse.com/events/147633",
       "showtimes": [],
       "id": "magoobys:/events/147633",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98149/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2131,6 +2294,7 @@
       "url": "https://www.dccomedyloft.com/events/147706",
       "showtimes": [],
       "id": "loft:/events/147706",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98186/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2142,6 +2306,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/148677",
       "showtimes": [],
       "id": "improv:/events/148677",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98751/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2153,6 +2318,7 @@
       "url": "https://www.dccomedyloft.com/events/148849",
       "showtimes": [],
       "id": "loft:/events/148849",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98909/full/data",
       "first_seen": "2026-12-08T23:05:47.127126+00:00"
     },
     {
@@ -2164,6 +2330,7 @@
       "url": "https://arlingtondrafthouse.com/shows/josh-wolf-touring-hard",
       "showtimes": [],
       "id": "drafthouse:/shows/josh-wolf-touring-hard",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/evente7989c26-3812-45ac-aac7-49204dd5a02a.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2175,6 +2342,7 @@
       "url": "https://www.dccomedyloft.com/events/145485",
       "showtimes": [],
       "id": "loft:/events/145485",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96761/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2186,6 +2354,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146094",
       "showtimes": [],
       "id": "improv:/events/146094",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/86216/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2197,6 +2366,7 @@
       "url": "https://www.magoobysjokehouse.com/events/145437",
       "showtimes": [],
       "id": "magoobys:/events/145437",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96721/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2208,6 +2378,7 @@
       "url": "https://www.dccomedyloft.com/events/148372",
       "showtimes": [],
       "id": "loft:/events/148372",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98545/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2219,6 +2390,7 @@
       "url": "https://www.dccomedyloft.com/events/145910",
       "showtimes": [],
       "id": "loft:/events/145910",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/54219/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2230,6 +2402,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145390",
       "showtimes": [],
       "id": "improv:/events/145390",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96430/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2241,6 +2414,7 @@
       "url": "https://www.magoobysjokehouse.com/events/127316",
       "showtimes": [],
       "id": "magoobys:/events/127316",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/85509/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2263,6 +2437,7 @@
       "url": "https://www.dccomedyloft.com/events/136945",
       "showtimes": [],
       "id": "loft:/events/136945",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/91294/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2274,6 +2449,7 @@
       "url": "https://www.dccomedyloft.com/events/146323",
       "showtimes": [],
       "id": "loft:/events/146323",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/67755/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2320,6 +2496,7 @@
         }
       ],
       "id": "port:robert kelly:2027-04-16",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiNTM3NDgwYTYtMzRiZi00YzgxLTg4YTItNmJlZTY5YTlkZWNhIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
@@ -2331,6 +2508,7 @@
       "url": "https://www.dccomedyloft.com/events/146783",
       "showtimes": [],
       "id": "loft:/events/146783",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/86074/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2342,6 +2520,7 @@
       "url": "https://arlingtondrafthouse.com/shows/james-austin-johnson",
       "showtimes": [],
       "id": "drafthouse:/shows/james-austin-johnson",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event589651bb-c66c-449a-bfeb-6b51955d214b.webp",
       "first_seen": "2026-12-11T12:42:51.375009+00:00"
     },
     {
@@ -2353,6 +2532,7 @@
       "url": "https://www.capitalonehall.com/events/detail/killers-of-kill-tony",
       "showtimes": [],
       "id": "hall:/events/detail/killers-of-kill-tony",
+      "image_url": "https://www.capitalonehall.com/assets/img/KillersOfKillTony_TYVA_1440x780-d9e6abbc73.jpg",
       "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
@@ -2364,6 +2544,7 @@
       "url": "https://www.capitalonehall.com/events/detail/bored-teachers-is-it-friday-yet-comedy-tour",
       "showtimes": [],
       "id": "hall:/events/detail/bored-teachers-is-it-friday-yet-comedy-tour",
+      "image_url": "https://www.capitalonehall.com/assets/img/BoredTeachers_TYVA_1440x780-3b272638d2.jpg",
       "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
@@ -2375,6 +2556,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146713",
       "showtimes": [],
       "id": "improv:/events/146713",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97526/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2386,6 +2568,7 @@
       "url": "https://www.magoobysjokehouse.com/events/139536",
       "showtimes": [],
       "id": "magoobys:/events/139536",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/92964/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2397,6 +2580,7 @@
       "url": "https://www.dccomedyloft.com/events/145566",
       "showtimes": [],
       "id": "loft:/events/145566",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/81441/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2408,6 +2592,7 @@
       "url": "https://arlingtondrafthouse.com/shows/chaunt-wayans-presents-apparently-im-grown-comedy-tour",
       "showtimes": [],
       "id": "drafthouse:/shows/chaunt-wayans-presents-apparently-im-grown-comedy-tour",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event82c3c8e6-396a-43fc-941b-fc8325162338.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2419,6 +2604,7 @@
       "url": "https://www.dccomedyloft.com/events/149142",
       "showtimes": [],
       "id": "loft:/events/149142",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99101/full/data",
       "first_seen": "2026-12-11T12:42:51.375009+00:00"
     },
     {
@@ -2430,6 +2616,7 @@
       "url": "https://www.capitalonehall.com/events/detail/henry-cho-its-what-i-do",
       "showtimes": [],
       "id": "hall:/events/detail/henry-cho-its-what-i-do",
+      "image_url": "https://www.capitalonehall.com/assets/img/HenryCho_TYVA_1440x780_GENERIC-f5817ac1d9.jpg",
       "first_seen": "2026-12-08T04:13:45.532971+00:00"
     },
     {
@@ -2441,6 +2628,7 @@
       "url": "https://arlingtondrafthouse.com/shows/armando-anto-maestro-of-comedy",
       "showtimes": [],
       "id": "drafthouse:/shows/armando-anto-maestro-of-comedy",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/others/unnamed16jpg1571f77f-4c41-427f-9b1b-693d51c9be49.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2452,6 +2640,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146095",
       "showtimes": [],
       "id": "improv:/events/146095",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/86215/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2463,6 +2652,7 @@
       "url": "https://www.magoobysjokehouse.com/events/141241",
       "showtimes": [],
       "id": "magoobys:/events/141241",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/94097/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2474,6 +2664,7 @@
       "url": "https://www.dccomedyloft.com/events/144825",
       "showtimes": [],
       "id": "loft:/events/144825",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96337/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2520,6 +2711,7 @@
         }
       ],
       "id": "port:hassan phills:2027-05-07",
+      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiYmNjZDNmMTgtNmUxZC00NzhkLThmMjAtODE4OGM2MTIwYTg3IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
@@ -2531,6 +2723,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/144743",
       "showtimes": [],
       "id": "improv:/events/144743",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96284/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2542,6 +2735,7 @@
       "url": "https://www.magoobysjokehouse.com/events/149242",
       "showtimes": [],
       "id": "magoobys:/events/149242",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/85231/full/data",
       "first_seen": "2026-12-12T12:22:36.978186+00:00"
     },
     {
@@ -2553,6 +2747,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/148673",
       "showtimes": [],
       "id": "improv:/events/148673",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98594/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2564,6 +2759,7 @@
       "url": "https://www.dccomedyloft.com/events/144214",
       "showtimes": [],
       "id": "loft:/events/144214",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95946/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2575,6 +2771,7 @@
       "url": "https://arlingtondrafthouse.com/shows/dulc-sloan",
       "showtimes": [],
       "id": "drafthouse:/shows/dulc-sloan",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event2b2664be-d716-4698-99ed-d26671f0e4f8.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2586,6 +2783,7 @@
       "url": "https://www.magoobysjokehouse.com/events/145690",
       "showtimes": [],
       "id": "magoobys:/events/145690",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96923/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2597,6 +2795,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/144727",
       "showtimes": [],
       "id": "improv:/events/144727",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96269/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2608,6 +2807,7 @@
       "url": "https://www.magoobysjokehouse.com/events/142564",
       "showtimes": [],
       "id": "magoobys:/events/142564",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/66109/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2619,6 +2819,7 @@
       "url": "https://www.dccomedyloft.com/events/143918",
       "showtimes": [],
       "id": "loft:/events/143918",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/79650/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2630,6 +2831,7 @@
       "url": "https://www.dccomedyloft.com/events/148639",
       "showtimes": [],
       "id": "loft:/events/148639",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/79230/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2641,6 +2843,7 @@
       "url": "https://arlingtondrafthouse.com/shows/emo-philips",
       "showtimes": [],
       "id": "drafthouse:/shows/emo-philips",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event7f91d26b-d144-4584-ae99-f40b285d87f1.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2652,6 +2855,7 @@
       "url": "https://www.dccomedyloft.com/events/147591",
       "showtimes": [],
       "id": "loft:/events/147591",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/56930/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2663,6 +2867,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/147347",
       "showtimes": [],
       "id": "improv:/events/147347",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97947/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2674,6 +2879,7 @@
       "url": "https://www.magoobysjokehouse.com/events/144742",
       "showtimes": [],
       "id": "magoobys:/events/144742",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96282/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2685,6 +2891,7 @@
       "url": "https://www.magoobysjokehouse.com/events/145241",
       "showtimes": [],
       "id": "magoobys:/events/145241",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/89533/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2696,6 +2903,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/146915",
       "showtimes": [],
       "id": "improv:/events/146915",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97647/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2707,6 +2915,7 @@
       "url": "https://www.dccomedyloft.com/events/144295",
       "showtimes": [],
       "id": "loft:/events/144295",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95997/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2718,6 +2927,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/148066",
       "showtimes": [],
       "id": "improv:/events/148066",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96464/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2729,6 +2939,7 @@
       "url": "https://www.dccomedyloft.com/events/145136",
       "showtimes": [],
       "id": "loft:/events/145136",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96511/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2740,6 +2951,7 @@
       "url": "https://www.magoobysjokehouse.com/events/144950",
       "showtimes": [],
       "id": "magoobys:/events/144950",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/89318/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2762,6 +2974,7 @@
       "url": "https://www.magoobysjokehouse.com/events/143204",
       "showtimes": [],
       "id": "magoobys:/events/143204",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/95264/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2773,6 +2986,7 @@
       "url": "https://www.dccomedyloft.com/events/145316",
       "showtimes": [],
       "id": "loft:/events/145316",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96659/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2784,6 +2998,7 @@
       "url": "https://dcimprov-com.seatengine.com/events/145387",
       "showtimes": [],
       "id": "improv:/events/145387",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96435/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
     },
     {
@@ -2795,6 +3010,7 @@
       "url": "https://www.magoobysjokehouse.com/events/140457",
       "showtimes": [],
       "id": "magoobys:/events/140457",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/50704/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2806,6 +3022,7 @@
       "url": "https://www.dccomedyloft.com/events/145475",
       "showtimes": [],
       "id": "loft:/events/145475",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96751/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2817,6 +3034,7 @@
       "url": "https://www.dccomedyloft.com/events/148609",
       "showtimes": [],
       "id": "loft:/events/148609",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/66600/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2828,6 +3046,7 @@
       "url": "https://www.dccomedyloft.com/events/142223",
       "showtimes": [],
       "id": "loft:/events/142223",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/94672/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2839,6 +3058,7 @@
       "url": "https://www.magoobysjokehouse.com/events/148708",
       "showtimes": [],
       "id": "magoobys:/events/148708",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98786/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2850,6 +3070,7 @@
       "url": "https://www.dccomedyloft.com/events/145538",
       "showtimes": [],
       "id": "loft:/events/145538",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96822/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2861,6 +3082,7 @@
       "url": "https://www.dccomedyloft.com/events/142221",
       "showtimes": [],
       "id": "loft:/events/142221",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/91673/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2872,6 +3094,7 @@
       "url": "https://www.dccomedyloft.com/events/147519",
       "showtimes": [],
       "id": "loft:/events/147519",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/98045/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2883,6 +3106,7 @@
       "url": "https://www.magoobysjokehouse.com/events/149545",
       "showtimes": [],
       "id": "magoobys:/events/149545",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/73353/full/data",
       "first_seen": "2026-12-16T11:58:05.342074+00:00"
     },
     {
@@ -2894,6 +3118,7 @@
       "url": "https://www.dccomedyloft.com/events/147322",
       "showtimes": [],
       "id": "loft:/events/147322",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/86082/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2905,6 +3130,7 @@
       "url": "https://www.dccomedyloft.com/events/149143",
       "showtimes": [],
       "id": "loft:/events/149143",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99102/full/data",
       "first_seen": "2026-12-11T12:42:51.375009+00:00"
     },
     {
@@ -2916,6 +3142,7 @@
       "url": "https://www.dccomedyloft.com/events/147010",
       "showtimes": [],
       "id": "loft:/events/147010",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97745/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2927,6 +3154,7 @@
       "url": "https://arlingtondrafthouse.com/shows/keon-polee",
       "showtimes": [],
       "id": "drafthouse:/shows/keon-polee",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventabd50e0b-300a-434e-b6d2-430dd381dff3.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2938,6 +3166,7 @@
       "url": "https://arlingtondrafthouse.com/shows/cactus-tate",
       "showtimes": [],
       "id": "drafthouse:/shows/cactus-tate",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventd9e9fc30-64e4-4dfb-8927-5271cbf474d9.webp",
       "first_seen": "2026-12-11T12:42:51.375009+00:00"
     },
     {
@@ -2949,6 +3178,7 @@
       "url": "https://www.magoobysjokehouse.com/events/140915",
       "showtimes": [],
       "id": "magoobys:/events/140915",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/96925/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2960,6 +3190,7 @@
       "url": "https://www.dccomedyloft.com/events/146614",
       "showtimes": [],
       "id": "loft:/events/146614",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97477/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2971,6 +3202,7 @@
       "url": "https://www.dccomedyloft.com/events/146616",
       "showtimes": [],
       "id": "loft:/events/146616",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/97477/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -2982,6 +3214,7 @@
       "url": "https://arlingtondrafthouse.com/shows/shuler-king",
       "showtimes": [],
       "id": "drafthouse:/shows/shuler-king",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event8335ecca-2592-4288-abb4-dcaccdc9d682.webp",
       "first_seen": "2026-12-08T04:50:29.509216+00:00"
     },
     {
@@ -2993,6 +3226,7 @@
       "url": "https://www.dccomedyloft.com/events/147592",
       "showtimes": [],
       "id": "loft:/events/147592",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/87158/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     }
   ]
