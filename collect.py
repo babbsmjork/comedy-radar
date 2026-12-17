@@ -27,21 +27,50 @@ TIME = re.compile(r'\b\d{1,2}:\d{2}\s*[AP]M\b', re.I)
 EXCLUDE = re.compile(r'\b(?:open\s*mic|new talent|comedian of the year|comedy school|murder mystery|jazz|concert|karaoke|magic show|trivia|podcast|improv jam|showcase|perfect liars club|date night|comedy competition|comedy contest|back outside comedy show|yolks on you|idiot.s guide to wine|comedy brunch)\b', re.I)
 COMEDY = re.compile(r'\b(?:stand[\s-]*up|comedian|comic|comedy)\b', re.I)
 
-def get(url):
+def get(url, *, timeout=45, robots_timeout=25):
     session = requests.Session()
     session.headers['User-Agent'] = UA
     parts = urlsplit(url)
     robots_url = f'{parts.scheme}://{parts.netloc}/robots.txt'
-    response = session.get(robots_url, timeout=25)
+    response = session.get(robots_url, timeout=robots_timeout)
     if response.status_code not in (404, 410):
         response.raise_for_status()
         rp = RobotFileParser()
         rp.parse(response.text.splitlines())
         if not rp.can_fetch(UA, url):
             raise RuntimeError('Calendar access disallowed by robots.txt')
-    response = session.get(url, timeout=45)
+    response = session.get(url, timeout=timeout)
     response.raise_for_status()
     return response.text
+
+
+def photo_url(value, page_url):
+    """Use event-supplied HTTPS images, not generic venue or tracking art."""
+    if not isinstance(value, str) or not value.strip():
+        return None
+    try:
+        value = urljoin(page_url, value.strip())
+        parts = urlsplit(value)
+        path = parts.path.casefold()
+        if (parts.scheme == 'https' and parts.hostname and not parts.username
+                and not parts.password and path not in ('', '/')
+                and not re.search(r'(?:\.svg$|logo|opengraph-image|placeholder|default[-_/]|favicon|pixel\.)', path)):
+            return value
+    except ValueError:
+        pass
+    return None
+
+
+def seatengine_photo(heading, page_url):
+    # Scope to the heading's individual card so other performers can't leak in.
+    card = heading.find_parent(class_='event-list-item')
+    if card:
+        for img in card.select('.el-image img'):
+            for attr in ('data-src', 'src'):
+                url = photo_url(img.get(attr), page_url)
+                if url and urlsplit(url).hostname == 'files.seatengine.com':
+                    return url
+    return None
 
 
 def parse_seatengine(html, url, venue, today):
@@ -112,6 +141,9 @@ def parse_seatengine(html, url, venue, today):
                      'date': future[0], 'end_date': future[-1],
                      'url': urljoin(url, a['href']),
                      'showtimes': [], 'id': f'{venue}:{urlsplit(urljoin(url,a["href"])).path}'})
+        image = seatengine_photo(h, url)
+        if image:
+            rows[-1]['image_url'] = image
     if not dated:
         raise RuntimeError('Event headings found, but no show dates parsed')
     if not rows:
@@ -215,6 +247,40 @@ def json_events(soup):
         try: yield from walk(json.loads(tag.get_text()))
         except (ValueError, TypeError): continue
 
+def detail_photo(soup, title, page_url):
+    def folded(value):
+        return ' '.join(str(value or '').casefold().split())
+
+    title = folded(title)
+    if not title:
+        return None
+    for event in json_events(soup):
+        if folded(event.get('name')) != title:
+            continue
+        images = event.get('image')
+        for image in images if isinstance(images, list) else [images]:
+            if isinstance(image, dict):
+                image = image.get('contentUrl') or image.get('url')
+            url = photo_url(image, page_url)
+            if url:
+                return url
+    # A site-wide social preview is not a photo for an individual event.
+    meta_title = soup.find('meta', property='og:title')
+    name = folded(meta_title.get('content')) if meta_title else ''
+    if name == title or name.startswith(title + ' |'):
+        image = soup.find('meta', property='og:image')
+        if image:
+            return photo_url(image.get('content'), page_url)
+    return None
+
+
+def with_detail_photo(row, soup):
+    image = detail_photo(soup, row['title'], row['url'])
+    if image:
+        row['image_url'] = image
+    return row
+
+
 def event_links(soup,url,pattern):
     out=set()
     for a in soup.find_all('a',href=True):
@@ -270,7 +336,7 @@ def detail_row(html,url,venue,today):
     desc=' '.join(descriptions) if any(descriptions) else txt[:8000]
     if EXCLUDE.search(title) or NOT_STANDUP.search(title) or not STANDUP.search(title+' '+desc): return None,True
     if re.search(r'\b(?:improv show|improvised (?:show|comedy|stories)|audience suggestions|improv alliance|sketch comedy (?:show|trio|group))\b',desc,re.I) and not re.search(r'\bstand[\s-]*up (?:show|tour|special)\b',title,re.I): return None,True
-    return {'venue':venue,'title':title,'performer':title,'date':future[0],'end_date':future[-1],'url':url,'showtimes':[],'id':f'{venue}:{urlsplit(url).path.rstrip("/")}'},True
+    return with_detail_photo({'venue':venue,'title':title,'performer':title,'date':future[0],'end_date':future[-1],'url':url,'showtimes':[],'id':f'{venue}:{urlsplit(url).path.rstrip("/")}'}, soup),True
 
 
 def rendered_html(browser,url,pattern,expand=False):
@@ -386,7 +452,7 @@ def collect_hall(url, venue, today):
                         continue
                     if not STANDUP.search(title+' '+evidence): continue
                     if re.search(r'\b(?:improv show|improvised comedy|sketch comedy (?:show|trio|group)|comedy sketch troupe|sketch comedy troupe)\b',evidence,re.I) and not re.search(r'\bstand[\s-]*up (?:show|tour|special)\b',title,re.I): continue
-                    rows.append({'venue':venue,'title':title,'performer':title,'date':future[0],'end_date':future[-1],'url':link,'showtimes':[],'id':f'{venue}:{key}'})
+                    rows.append(with_detail_photo({'venue':venue,'title':title,'performer':title,'date':future[0],'end_date':future[-1],'url':link,'showtimes':[],'id':f'{venue}:{key}'}, BeautifulSoup(raw, 'html.parser')))
                     print(f'hall: eligible {title} / {future[0]}',flush=True)
                 except Exception as exc:
                     errors+=1
@@ -440,7 +506,7 @@ def draft_row(html, url, today):
     txt=re.split(r'Venue details|Quick stats|Related (?:shows|events)|Upcoming shows|About the venue',txt,maxsplit=1,flags=re.I)[0]
     evidence=' '.join(descriptions+[txt])
     if not DRAFT_COMEDY.search(title+' '+evidence): return None,True
-    return {'venue':'drafthouse','title':title,'performer':title,'date':future[0],'end_date':future[-1], 'url':url,'showtimes':[], 'id':f'drafthouse:{urlsplit(url).path.rstrip("/")}'}, True
+    return with_detail_photo({'venue':'drafthouse','title':title,'performer':title,'date':future[0],'end_date':future[-1], 'url':url,'showtimes':[], 'id':f'drafthouse:{urlsplit(url).path.rstrip("/")}'}, soup), True
 
 
 def draft_page_links(browser,url,monthly=False):
@@ -685,6 +751,31 @@ def collect_port_feed(url, venue, today):
     return parse_port_feed(response.json(), venue, today)
 
 
+def add_port_photos(rows, cached):
+    """Try one ticket page per new engagement; listing collection never depends on it."""
+    images = {(old['id'], old.get('url')): old['image_url']
+              for old in cached if old.get('image_url') and old.get('id')}
+    attempts = 0
+    for row in rows:
+        ticket_url = port_https_url(row.get('url'), 'seetickets.us')
+        if not ticket_url:
+            continue
+        key = (row['id'], ticket_url)
+        image = images.get(key)
+        if not image and attempts < 12:
+            attempts += 1
+            try:
+                html = get(ticket_url, timeout=(5, 8), robots_timeout=(5, 8))
+                image = detail_photo(BeautifulSoup(html, 'html.parser'), row['title'], ticket_url)
+                image = port_https_url(image, 'seetickets.us')
+            except Exception as exc:
+                # A denied or rate-limited ticket site must not block the Port feed.
+                if any(marker in str(exc) for marker in ('403', '429', 'disallowed')):
+                    attempts = 12
+        if image:
+            row['image_url'] = image
+
+
 def keep_port_engagement_ids(rows, cached):
     # If yesterday dropped out of a multi-day run, keep its existing identity.
     used = set()
@@ -711,6 +802,7 @@ def main():
             if venue == 'port':
                 rows = collect_port_feed(url, venue, today)
                 keep_port_engagement_ids(rows, events)
+                add_port_photos(rows, events)
             elif venue == 'hall':
                 rows, partial = collect_hall(url, venue, today)
             elif venue == 'drafthouse':
