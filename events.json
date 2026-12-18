@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T11:53:45.906517+00:00",
+  "updated_at": "2026-12-18T11:54:40.697130+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-17T11:53:45.906517+00:00",
+      "last_success": "2026-12-18T11:54:40.697130+00:00",
       "count": 46
     },
     "loft": {
-      "last_success": "2026-12-17T11:53:45.906517+00:00",
-      "count": 74
+      "last_success": "2026-12-18T11:54:40.697130+00:00",
+      "count": 75
     },
     "improv": {
-      "last_success": "2026-12-17T11:53:45.906517+00:00",
-      "count": 58
+      "last_success": "2026-12-18T11:54:40.697130+00:00",
+      "count": 56
     },
     "port": {
-      "last_success": "2026-12-17T11:53:45.906517+00:00",
+      "last_success": "2026-12-18T11:54:40.697130+00:00",
       "count": 14
     },
     "drafthouse": {
@@ -31,108 +31,6 @@
     }
   },
   "events": [
-    {
-      "venue": "improv",
-      "title": "Darren Fleet",
-      "performer": "Darren Fleet",
-      "date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "url": "https://dcimprov-com.seatengine.com/events/141034",
-      "showtimes": [],
-      "id": "improv:/events/141034",
-      "image_url": "https://files.seatengine.com/talent/headshots/photos/93920/full/data",
-      "first_seen": "2026-12-08T03:22:26.751146+00:00"
-    },
-    {
-      "venue": "improv",
-      "title": "Read the Room",
-      "performer": "Read the Room",
-      "date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "url": "https://dcimprov-com.seatengine.com/events/141135",
-      "showtimes": [],
-      "id": "improv:/events/141135",
-      "image_url": "https://files.seatengine.com/talent/headshots/photos/49066/full/data",
-      "first_seen": "2026-12-08T03:22:26.751146+00:00"
-    },
-    {
-      "venue": "magoobys",
-      "title": "Sam Morril",
-      "performer": "Sam Morril",
-      "date": "2026-12-17",
-      "end_date": "2026-12-19",
-      "url": "https://www.magoobysjokehouse.com/events/141153",
-      "showtimes": [],
-      "id": "magoobys:/events/141153",
-      "image_url": "https://files.seatengine.com/talent/headshots/photos/94023/full/data",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "loft",
-      "title": "Tom Hearn",
-      "performer": "Tom Hearn",
-      "date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "url": "https://www.dccomedyloft.com/events/139999",
-      "showtimes": [],
-      "id": "loft:/events/139999",
-      "image_url": "https://files.seatengine.com/talent/headshots/photos/93268/full/data",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "port",
-      "title": "Usama Siddiquee",
-      "performer": "Usama Siddiquee",
-      "date": "2026-12-17",
-      "end_date": "2026-12-19",
-      "url": "https://wl.seetickets.us/event/usama-siddiquee/690246?afflky=ThePortComedyClub",
-      "showtimes": [
-        "Thu Dec 17, 8:00 PM",
-        "Fri Dec 18, 7:30 PM",
-        "Fri Dec 18, 9:45 PM",
-        "Sat Dec 19, 7:00 PM",
-        "Sat Dec 19, 9:30 PM"
-      ],
-      "performances": [
-        {
-          "start_local": "2026-12-17T20:00",
-          "date": "2026-12-17",
-          "time": "8:00 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-18-0100-usama-siddiquee",
-          "ticket_url": "https://wl.seetickets.us/event/usama-siddiquee/690246?afflky=ThePortComedyClub"
-        },
-        {
-          "start_local": "2026-12-18T19:30",
-          "date": "2026-12-18",
-          "time": "7:30 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0030-usama-siddiquee",
-          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690247?afflky=ThePortComedyClub"
-        },
-        {
-          "start_local": "2026-12-18T21:45",
-          "date": "2026-12-18",
-          "time": "9:45 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0245-usama-siddiquee",
-          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690249?afflky=ThePortComedyClub"
-        },
-        {
-          "start_local": "2026-12-19T19:00",
-          "date": "2026-12-19",
-          "time": "7:00 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-20-0000-usama-siddiquee",
-          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690250?afflky=ThePortComedyClub"
-        },
-        {
-          "start_local": "2026-12-19T21:30",
-          "date": "2026-12-19",
-          "time": "9:30 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-20-0230-usama-siddiquee",
-          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690248?afflky=ThePortComedyClub"
-        }
-      ],
-      "id": "port:usama siddiquee:2026-12-17",
-      "first_seen": "2026-12-08T23:15:15.920533+00:00"
-    },
     {
       "venue": "loft",
       "title": "Ahamed Weinberg",
@@ -180,6 +78,64 @@
       "id": "improv:/events/140593",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/93650/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "Sam Morril",
+      "performer": "Sam Morril",
+      "date": "2026-12-18",
+      "end_date": "2026-12-19",
+      "url": "https://www.magoobysjokehouse.com/events/141153",
+      "showtimes": [],
+      "id": "magoobys:/events/141153",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/94023/full/data",
+      "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "port",
+      "title": "Usama Siddiquee",
+      "performer": "Usama Siddiquee",
+      "date": "2026-12-18",
+      "end_date": "2026-12-19",
+      "url": "https://wl.seetickets.us/event/Usama-Siddiquee/690247?afflky=ThePortComedyClub",
+      "showtimes": [
+        "Fri Dec 18, 7:30 PM",
+        "Fri Dec 18, 9:45 PM",
+        "Sat Dec 19, 7:00 PM",
+        "Sat Dec 19, 9:30 PM"
+      ],
+      "performances": [
+        {
+          "start_local": "2026-12-18T19:30",
+          "date": "2026-12-18",
+          "time": "7:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0030-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690247?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-18T21:45",
+          "date": "2026-12-18",
+          "time": "9:45 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0245-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690249?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-19T19:00",
+          "date": "2026-12-19",
+          "time": "7:00 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-20-0000-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690250?afflky=ThePortComedyClub"
+        },
+        {
+          "start_local": "2026-12-19T21:30",
+          "date": "2026-12-19",
+          "time": "9:30 PM",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-20-0230-usama-siddiquee",
+          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690248?afflky=ThePortComedyClub"
+        }
+      ],
+      "id": "port:usama siddiquee:2026-12-17",
+      "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
       "venue": "improv",
@@ -576,14 +532,14 @@
           "start_local": "2027-01-16T19:00",
           "date": "2027-01-16",
           "time": "7:00 PM",
-          "source_url": "https://killingtonight.com/baltimore",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-17-0000-rory-scovel",
           "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712063?afflky=ThePortComedyClub"
         },
         {
           "start_local": "2027-01-16T21:30",
           "date": "2027-01-16",
           "time": "9:30 PM",
-          "source_url": "https://killingtonight.com/baltimore",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-17-0230-rory-scovel",
           "ticket_url": "https://wl.seetickets.us/event/Rory-Scovel/712064?afflky=ThePortComedyClub"
         }
       ],
@@ -886,6 +842,18 @@
       "id": "loft:/events/144274",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/95984/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Pedro Gonzalez",
+      "performer": "Pedro Gonzalez",
+      "date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "url": "https://www.dccomedyloft.com/events/149696",
+      "showtimes": [],
+      "id": "loft:/events/149696",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99478/full/data",
+      "first_seen": "2026-12-18T11:54:40.697130+00:00"
     },
     {
       "venue": "loft",
@@ -1383,6 +1351,18 @@
       "id": "improv:/events/147331",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/97932/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Stef Dag",
+      "performer": "Stef Dag",
+      "date": "2027-02-18",
+      "end_date": "2027-02-20",
+      "url": "https://www.dccomedyloft.com/events/149732",
+      "showtimes": [],
+      "id": "loft:/events/149732",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99497/full/data",
+      "first_seen": "2026-12-18T11:54:40.697130+00:00"
     },
     {
       "venue": "drafthouse",
