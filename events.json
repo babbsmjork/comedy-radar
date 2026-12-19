@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-18T11:54:40.697130+00:00",
+  "updated_at": "2026-12-19T11:46:56.639687+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-18T11:54:40.697130+00:00",
-      "count": 46
+      "last_success": "2026-12-19T11:46:56.639687+00:00",
+      "count": 48
     },
     "loft": {
-      "last_success": "2026-12-18T11:54:40.697130+00:00",
+      "last_success": "2026-12-19T11:46:56.639687+00:00",
       "count": 75
     },
     "improv": {
-      "last_success": "2026-12-18T11:54:40.697130+00:00",
-      "count": 56
+      "last_success": "2026-12-19T11:46:56.639687+00:00",
+      "count": 57
     },
     "port": {
-      "last_success": "2026-12-18T11:54:40.697130+00:00",
+      "last_success": "2026-12-19T11:46:56.639687+00:00",
       "count": 14
     },
     "drafthouse": {
@@ -22,7 +22,7 @@
       "count": 24
     },
     "hall": {
-      "error": "Partial coverage: 43 dated cards, 37 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
+      "error": "Partial coverage: 44 dated cards, 39 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
       "count": 7
     },
     "arena": {
@@ -35,7 +35,7 @@
       "venue": "loft",
       "title": "Ahamed Weinberg",
       "performer": "Ahamed Weinberg",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "end_date": "2026-12-20",
       "url": "https://www.dccomedyloft.com/events/135730",
       "showtimes": [],
@@ -47,7 +47,7 @@
       "venue": "loft",
       "title": "Felonious Munk",
       "performer": "Felonious Munk",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "end_date": "2026-12-20",
       "url": "https://www.dccomedyloft.com/events/134183",
       "showtimes": [],
@@ -59,7 +59,7 @@
       "venue": "improv",
       "title": "Josh Adam Meyers",
       "performer": "Josh Adam Meyers",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "end_date": "2026-12-19",
       "url": "https://dcimprov-com.seatengine.com/events/143722",
       "showtimes": [],
@@ -71,7 +71,7 @@
       "venue": "improv",
       "title": "Sam Jay",
       "performer": "Sam Jay",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "end_date": "2026-12-19",
       "url": "https://dcimprov-com.seatengine.com/events/140593",
       "showtimes": [],
@@ -83,7 +83,7 @@
       "venue": "magoobys",
       "title": "Sam Morril",
       "performer": "Sam Morril",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "end_date": "2026-12-19",
       "url": "https://www.magoobysjokehouse.com/events/141153",
       "showtimes": [],
@@ -95,30 +95,14 @@
       "venue": "port",
       "title": "Usama Siddiquee",
       "performer": "Usama Siddiquee",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "end_date": "2026-12-19",
-      "url": "https://wl.seetickets.us/event/Usama-Siddiquee/690247?afflky=ThePortComedyClub",
+      "url": "https://wl.seetickets.us/event/Usama-Siddiquee/690250?afflky=ThePortComedyClub",
       "showtimes": [
-        "Fri Dec 18, 7:30 PM",
-        "Fri Dec 18, 9:45 PM",
         "Sat Dec 19, 7:00 PM",
         "Sat Dec 19, 9:30 PM"
       ],
       "performances": [
-        {
-          "start_local": "2026-12-18T19:30",
-          "date": "2026-12-18",
-          "time": "7:30 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0030-usama-siddiquee",
-          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690247?afflky=ThePortComedyClub"
-        },
-        {
-          "start_local": "2026-12-18T21:45",
-          "date": "2026-12-18",
-          "time": "9:45 PM",
-          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2026-12-19-0245-usama-siddiquee",
-          "ticket_url": "https://wl.seetickets.us/event/Usama-Siddiquee/690249?afflky=ThePortComedyClub"
-        },
         {
           "start_local": "2026-12-19T19:00",
           "date": "2026-12-19",
@@ -676,6 +660,18 @@
       "id": "magoobys:/events/146319",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/98785/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "Bret Ernst",
+      "performer": "Bret Ernst",
+      "date": "2027-01-21",
+      "end_date": "2027-01-23",
+      "url": "https://www.magoobysjokehouse.com/events/149847",
+      "showtimes": [],
+      "id": "magoobys:/events/149847",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/85812/full/data",
+      "first_seen": "2026-12-19T11:46:56.639687+00:00"
     },
     {
       "venue": "improv",
@@ -2480,6 +2476,18 @@
       "first_seen": "2026-12-08T23:15:15.920533+00:00"
     },
     {
+      "venue": "magoobys",
+      "title": "Joe Wong",
+      "performer": "Joe Wong",
+      "date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "url": "https://www.magoobysjokehouse.com/events/149849",
+      "showtimes": [],
+      "id": "magoobys:/events/149849",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99577/full/data",
+      "first_seen": "2026-12-19T11:46:56.639687+00:00"
+    },
+    {
       "venue": "loft",
       "title": "Brendan Sagalow",
       "performer": "Brendan Sagalow",
@@ -2646,6 +2654,18 @@
       "id": "loft:/events/144825",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/96337/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Tacarra Williams",
+      "performer": "Tacarra Williams",
+      "date": "2027-05-06",
+      "end_date": "2027-05-08",
+      "url": "https://dcimprov-com.seatengine.com/events/149818",
+      "showtimes": [],
+      "id": "improv:/events/149818",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/99551/full/data",
+      "first_seen": "2026-12-19T11:46:56.639687+00:00"
     },
     {
       "venue": "port",
