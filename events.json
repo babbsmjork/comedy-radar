@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-25T11:53:40.733139+00:00",
+  "updated_at": "2026-12-26T11:47:04.426724+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-25T11:53:40.733139+00:00",
-      "count": 45
+      "last_success": "2026-12-26T11:47:04.426724+00:00",
+      "count": 46
     },
     "loft": {
-      "last_success": "2026-12-25T11:53:40.733139+00:00",
+      "last_success": "2026-12-26T11:47:04.426724+00:00",
       "count": 75
     },
     "improv": {
-      "last_success": "2026-12-25T11:53:40.733139+00:00",
+      "last_success": "2026-12-26T11:47:04.426724+00:00",
       "count": 52
     },
     "port": {
-      "last_success": "2026-12-25T11:53:40.733139+00:00",
+      "last_success": "2026-12-26T11:47:04.426724+00:00",
       "count": 13
     },
     "drafthouse": {
@@ -2887,6 +2887,18 @@
       "id": "magoobys:/events/140457",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/50704/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "Corey B",
+      "performer": "Corey B",
+      "date": "2027-06-17",
+      "end_date": "2027-06-19",
+      "url": "https://www.magoobysjokehouse.com/events/150137",
+      "showtimes": [],
+      "id": "magoobys:/events/150137",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/69405/full/data",
+      "first_seen": "2026-12-26T11:47:04.426724+00:00"
     },
     {
       "venue": "loft",
