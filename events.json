@@ -1,35 +1,32 @@
 {
-  "updated_at": "2026-12-28T11:59:29.218935+00:00",
+  "updated_at": "2026-12-29T11:57:41.822322+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-27T11:51:51.895617+00:00",
-      "count": 47,
-      "error": "500 Server Error: Internal Server Error for url: https://www.magoobysjokehouse.com/events"
+      "last_success": "2026-12-29T11:57:41.822322+00:00",
+      "count": 47
     },
     "loft": {
-      "last_success": "2026-12-27T11:51:51.895617+00:00",
-      "count": 75,
-      "error": "500 Server Error: Internal Server Error for url: https://www.dccomedyloft.com/events"
+      "last_success": "2026-12-29T11:57:41.822322+00:00",
+      "count": 75
     },
     "improv": {
-      "last_success": "2026-12-27T11:51:51.895617+00:00",
-      "count": 52,
-      "error": "503 Server Error: Service Unavailable for url: https://dcimprov-com.seatengine.com/events"
+      "last_success": "2026-12-29T11:57:41.822322+00:00",
+      "count": 51
     },
     "port": {
-      "last_success": "2026-12-28T11:59:29.218935+00:00",
+      "last_success": "2026-12-29T11:57:41.822322+00:00",
       "count": 13
     },
     "drafthouse": {
-      "error": "Partial coverage: 27 of 27 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
-      "count": 24
+      "error": "Partial coverage: 28 of 29 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
+      "count": 25
     },
     "hall": {
       "error": "Partial coverage: 41 dated cards, 37 detail checks, 0 fetch errors, 0 missing descriptions; full schedule unverified",
       "count": 7
     },
     "arena": {
-      "error": "Partial coverage: 15 of 15 detail links parsed; full schedule not verified (0 fetch errors)",
+      "error": "Partial coverage: 16 of 16 detail links parsed; full schedule not verified (0 fetch errors)",
       "count": 1
     }
   },
@@ -1118,6 +1115,18 @@
       "id": "port:learnmore jonasi:2027-02-11",
       "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMTIwNDIyYWEtMjBhYy00NjkxLTk2NjYtZDA5ZDg5YmNiZGQxIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
       "first_seen": "2026-12-13T12:18:57.286487+00:00"
+    },
+    {
+      "venue": "drafthouse",
+      "title": "Adult Bingo & Naughty Games",
+      "performer": "Adult Bingo & Naughty Games",
+      "date": "2027-02-12",
+      "end_date": "2027-02-13",
+      "url": "https://arlingtondrafthouse.com/shows/adult-bingo-naughty-games",
+      "showtimes": [],
+      "id": "drafthouse:/shows/adult-bingo-naughty-games",
+      "image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventb55fd476-c4e3-42a8-b88a-30ccf3a32551.webp",
+      "first_seen": "2026-12-29T11:57:41.822322+00:00"
     },
     {
       "venue": "loft",
