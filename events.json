@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-29T11:57:41.822322+00:00",
+  "updated_at": "2026-12-30T11:54:41.334381+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-29T11:57:41.822322+00:00",
-      "count": 47
+      "last_success": "2026-12-30T11:54:41.334381+00:00",
+      "count": 46
     },
     "loft": {
-      "last_success": "2026-12-29T11:57:41.822322+00:00",
+      "last_success": "2026-12-30T11:54:41.334381+00:00",
       "count": 75
     },
     "improv": {
-      "last_success": "2026-12-29T11:57:41.822322+00:00",
+      "last_success": "2026-12-30T11:54:41.334381+00:00",
       "count": 51
     },
     "port": {
-      "last_success": "2026-12-29T11:57:41.822322+00:00",
+      "last_success": "2026-12-30T11:54:41.334381+00:00",
       "count": 13
     },
     "drafthouse": {
@@ -27,22 +27,10 @@
     },
     "arena": {
       "error": "Partial coverage: 16 of 16 detail links parsed; full schedule not verified (0 fetch errors)",
-      "count": 1
+      "count": 0
     }
   },
   "events": [
-    {
-      "venue": "magoobys",
-      "title": "Gaspare Randazzo",
-      "performer": "Gaspare Randazzo",
-      "date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "url": "https://www.magoobysjokehouse.com/events/145436",
-      "showtimes": [],
-      "id": "magoobys:/events/145436",
-      "image_url": "https://files.seatengine.com/talent/headshots/photos/55978/full/data",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
     {
       "venue": "loft",
       "title": "Malik Elassal",
