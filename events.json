@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-31T11:55:52.583293+00:00",
+  "updated_at": "2027-01-01T11:54:37.836206+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2026-12-31T11:55:52.583293+00:00",
+      "last_success": "2027-01-01T11:54:37.836206+00:00",
       "count": 46
     },
     "loft": {
-      "last_success": "2026-12-31T11:55:52.583293+00:00",
+      "last_success": "2027-01-01T11:54:37.836206+00:00",
       "count": 75
     },
     "improv": {
-      "last_success": "2026-12-31T11:55:52.583293+00:00",
-      "count": 51
+      "last_success": "2027-01-01T11:54:37.836206+00:00",
+      "count": 52
     },
     "port": {
-      "last_success": "2026-12-31T11:55:52.583293+00:00",
+      "last_success": "2027-01-01T11:54:37.836206+00:00",
       "count": 13
     },
     "drafthouse": {
-      "error": "Partial coverage: 28 of 29 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
+      "error": "Partial coverage: 28 of 28 discovered pages parsed; complete calendar unverified (0 fetch/discovery errors)",
       "count": 25
     },
     "hall": {
@@ -35,36 +35,12 @@
       "venue": "loft",
       "title": "Malik Elassal",
       "performer": "Malik Elassal",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "end_date": "2027-01-02",
       "url": "https://www.dccomedyloft.com/events/135243",
       "showtimes": [],
       "id": "loft:/events/135243",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/96642/full/data",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "magoobys",
-      "title": "Nye Comedy Bash With Rich Vos",
-      "performer": "Nye Comedy Bash With Rich Vos",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "url": "https://www.magoobysjokehouse.com/events/147047",
-      "showtimes": [],
-      "id": "magoobys:/events/147047",
-      "image_url": "https://files.seatengine.com/talent/headshots/photos/97712/full/data",
-      "first_seen": "2026-12-08T03:14:57.613210+00:00"
-    },
-    {
-      "venue": "loft",
-      "title": "Ryan Goodcase",
-      "performer": "Ryan Goodcase",
-      "date": "2026-12-31",
-      "end_date": "2027-01-02",
-      "url": "https://www.dccomedyloft.com/events/146924",
-      "showtimes": [],
-      "id": "loft:/events/146924",
-      "image_url": "https://files.seatengine.com/talent/headshots/photos/76571/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
@@ -78,6 +54,18 @@
       "id": "improv:/events/142421",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/81104/full/data",
       "first_seen": "2026-12-08T03:22:26.751146+00:00"
+    },
+    {
+      "venue": "loft",
+      "title": "Ryan Goodcase",
+      "performer": "Ryan Goodcase",
+      "date": "2027-01-01",
+      "end_date": "2027-01-02",
+      "url": "https://www.dccomedyloft.com/events/146924",
+      "showtimes": [],
+      "id": "loft:/events/146924",
+      "image_url": "https://files.seatengine.com/talent/headshots/photos/76571/full/data",
+      "first_seen": "2026-12-08T03:14:57.613210+00:00"
     },
     {
       "venue": "loft",
@@ -783,14 +771,14 @@
           "start_local": "2027-01-30T19:00",
           "date": "2027-01-30",
           "time": "7:00 PM",
-          "source_url": "https://killingtonight.com/baltimore",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-31-0000-chris-higgins",
           "ticket_url": "https://wl.seetickets.us/event/Chris-Higgins/714399?afflky=ThePortComedyClub"
         },
         {
           "start_local": "2027-01-30T21:30",
           "date": "2027-01-30",
           "time": "9:30 PM",
-          "source_url": "https://killingtonight.com/baltimore",
+          "source_url": "https://killingtonight.com/baltimore/scraped%3Aport-comedy-club-2027-01-31-0230-chris-higgins",
           "ticket_url": "https://wl.seetickets.us/event/Chris-Higgins/714400?afflky=ThePortComedyClub"
         }
       ],
@@ -1139,6 +1127,18 @@
       "id": "magoobys:/events/149538",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/99363/full/data",
       "first_seen": "2026-12-16T11:58:05.342074+00:00"
+    },
+    {
+      "venue": "magoobys",
+      "title": "JOEY REILLY a.k.a. JoeyDaDad",
+      "performer": "JOEY REILLY a.k.a. JoeyDaDad",
+      "date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "url": "https://www.magoobysjokehouse.com/events/150372",
+      "showtimes": [],
+      "id": "magoobys:/events/150372",
+      "image_url": "https://files.seatengine.com/public/org/173/venue/ca1d7f69-a5c8-4f20-967c-be1417e0bbd7/uploaded-images/img_0233.jpg",
+      "first_seen": "2027-01-01T11:54:37.836206+00:00"
     },
     {
       "venue": "improv",
@@ -2136,6 +2136,18 @@
       "id": "magoobys:/events/147633",
       "image_url": "https://files.seatengine.com/talent/headshots/photos/98149/full/data",
       "first_seen": "2026-12-08T03:14:57.613210+00:00"
+    },
+    {
+      "venue": "improv",
+      "title": "Dale Elliott Jr.: Good Friend, Bad Company",
+      "performer": "Dale Elliott Jr.: Good Friend, Bad Company",
+      "date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "url": "https://dcimprov-com.seatengine.com/events/150365",
+      "showtimes": [],
+      "id": "improv:/events/150365",
+      "image_url": "https://files.seatengine.com/public/org/162/venue/78ecd917-7cfc-4abc-b766-16b38fb984b4/uploaded-images/Dale%20Elliott%20JR%203.jpg",
+      "first_seen": "2027-01-01T11:54:37.836206+00:00"
     },
     {
       "venue": "loft",
