@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-01T11:54:37.836206+00:00",
+  "updated_at": "2027-01-02T11:46:39.619137+00:00",
   "sources": {
     "magoobys": {
-      "last_success": "2027-01-01T11:54:37.836206+00:00",
+      "last_success": "2027-01-02T11:46:39.619137+00:00",
       "count": 46
     },
     "loft": {
-      "last_success": "2027-01-01T11:54:37.836206+00:00",
+      "last_success": "2027-01-02T11:46:39.619137+00:00",
       "count": 75
     },
     "improv": {
-      "last_success": "2027-01-01T11:54:37.836206+00:00",
+      "last_success": "2027-01-02T11:46:39.619137+00:00",
       "count": 52
     },
     "port": {
-      "last_success": "2027-01-01T11:54:37.836206+00:00",
+      "last_success": "2027-01-02T11:46:39.619137+00:00",
       "count": 13
     },
     "drafthouse": {
@@ -35,7 +35,7 @@
       "venue": "loft",
       "title": "Malik Elassal",
       "performer": "Malik Elassal",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "end_date": "2027-01-02",
       "url": "https://www.dccomedyloft.com/events/135243",
       "showtimes": [],
@@ -47,7 +47,7 @@
       "venue": "improv",
       "title": "Ryan Davis",
       "performer": "Ryan Davis",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "end_date": "2027-01-03",
       "url": "https://dcimprov-com.seatengine.com/events/142421",
       "showtimes": [],
@@ -59,7 +59,7 @@
       "venue": "loft",
       "title": "Ryan Goodcase",
       "performer": "Ryan Goodcase",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "end_date": "2027-01-02",
       "url": "https://www.dccomedyloft.com/events/146924",
       "showtimes": [],
